@@ -1,0 +1,1848 @@
+{
+  "nationales": [
+    {
+      "titre": "Aide de base au revenu (ABR – FEAGA / PAC)",
+      "description": "Aide annuelle découplée versée aux agriculteurs pour soutenir leur revenu et maintenir leur activité agricole.",
+      "condition": "L'exploitant doit être agriculteur actif, disposer de droits à paiement de base (DPB) et les activer sur des hectares agricoles admissibles, notamment les surfaces arboricoles respectant les critères PAC.",
+      "lien": "https://agriculture.gouv.fr/les-paiements-directs-decouples"
+    },
+    {
+      "titre": "Écorégime (PAC 2023-2027 – FEAGA)",
+      "description": "Aide annuelle rémunérant les pratiques agricoles favorables à la biodiversité, au climat et à la préservation des ressources naturelles, notamment certaines pratiques appliquées aux cultures permanentes et aux infrastructures agroécologiques.",
+      "condition": "L'exploitation doit respecter les critères de l'une des voies d'accès à l'écorégime, notamment les pratiques agroécologiques, la certification biologique ou la présence d'infrastructures agroécologiques, et disposer de surfaces admissibles.",
+      "lien": "https://agriculture.gouv.fr/les-paiements-directs-decouples"
+    },
+    {
+      "titre": "Aide redistributive complémentaire au revenu (PAC – FEAGA)",
+      "description": "Aide annuelle complémentaire destinée à renforcer le soutien financier des petites et moyennes exploitations agricoles.",
+      "condition": "L'exploitation doit activer des DPB sur des hectares admissibles et respecter les conditions d'attribution de l'aide redistributive.",
+      "lien": "https://agriculture.gouv.fr/telecharger/135192"
+    },
+    {
+      "titre": "Aide complémentaire au revenu pour les jeunes agriculteurs (ACJA – PAC / FEAGA)",
+      "description": "Aide annuelle complémentaire destinée à accompagner les jeunes agriculteurs lors de leur installation et du développement de leur exploitation.",
+      "condition": "L'exploitant doit satisfaire aux critères d'âge, de première installation, de compétence et de contrôle de l'exploitation définis par la réglementation PAC.",
+      "lien": "https://agriculture.gouv.fr/les-paiements-directs-decouples"
+    },
+    {
+      "titre": "Aide à la conversion à l'agriculture biologique (CAB – FEADER)",
+      "description": "Aide pluriannuelle compensant les surcoûts et les pertes de revenus liés à la conversion de parcelles agricoles à l'agriculture biologique, y compris les cultures arboricoles éligibles.",
+      "condition": "L'exploitant doit engager des parcelles en conversion biologique, respecter le cahier des charges de l'agriculture biologique et satisfaire aux conditions régionales de souscription.",
+      "lien": "https://agriculture.gouv.fr/les-aides-surfaciques-au-developpement-rural"
+    },
+    {
+      "titre": "Mesures agroenvironnementales et climatiques (MAEC – FEADER)",
+      "description": "Aides pluriannuelles rémunérant l'adoption ou le maintien de pratiques agricoles favorables à la biodiversité, aux sols, à l'eau et à l'adaptation au changement climatique.",
+      "condition": "L'exploitation doit être située dans un territoire proposant une MAEC adaptée, disposer de parcelles éligibles et respecter les engagements du cahier des charges correspondant pendant la durée du contrat.",
+      "lien": "https://agriculture.gouv.fr/les-aides-surfaciques-au-developpement-rural"
+    },
+    {
+      "titre": "Indemnité compensatoire de handicaps naturels (ICHN – FEADER)",
+      "description": "Aide annuelle compensant les contraintes naturelles et économiques rencontrées par les exploitations agricoles situées dans les zones défavorisées.",
+      "condition": "L'exploitation doit être située dans une zone éligible, satisfaire aux critères de localisation et de revenu agricole et respecter les conditions spécifiques applicables aux surfaces végétales ou animales.",
+      "lien": "https://agriculture.gouv.fr/quest-ce-que-lichn"
+    },
+    {
+      "titre": "Aides FEADER aux investissements agricoles et agroforestiers (interventions du PSN, notamment 73.01 et 73.02)",
+      "description": "Soutiens à l'investissement pouvant financer, selon les dispositifs régionaux, des équipements agricoles, des aménagements agroforestiers, des plantations de haies et des infrastructures écologiques.",
+      "condition": "Le projet doit correspondre aux dépenses éligibles de l'intervention ouverte dans la région concernée, respecter ses critères de sélection et obtenir l'accord de financement avant le commencement des investissements.",
+      "lien": "https://agriculture.gouv.fr/telecharger/135906"
+    },
+    {
+      "titre": "Subvention à l'assurance multirisque climatique des récoltes (PAC – FEADER / FNGRA)",
+      "description": "Dispositif annuel de soutien à la souscription d'une assurance récolte couvrant les pertes de production liées aux aléas climatiques, notamment la sécheresse, le gel et les événements météorologiques extrêmes.",
+      "condition": "L'exploitant doit souscrire un contrat d'assurance multirisque climatique éligible couvrant une production agricole assurée et respecter les conditions réglementaires de subvention.",
+      "lien": "https://www.franceagrimer.fr/"
+    }
+  ],
+  "regionales": {
+    "Occitanie": [
+      {
+        "titre": "FEADER – Investissements dans les exploitations agricoles",
+        "description": "Dispositif régional soutenant les investissements des exploitations pour accélérer la transition agroécologique, diversifier les productions et renforcer leur adaptation au changement climatique.",
+        "condition": "Le demandeur doit être agriculteur éligible et présenter un projet d'investissement répondant aux critères de l'appel à projets régional.",
+        "lien": "https://www.europe-en-occitanie.eu/Investissements-exploitations-agricoles-FEADER23-27"
+      },
+      {
+        "titre": "FEADER – Aide aux infrastructures hydrauliques agricoles",
+        "description": "Soutien aux investissements individuels dans les infrastructures d'irrigation agricole pour accompagner l'adaptation au changement climatique et la diversification des productions.",
+        "condition": "L'exploitant doit présenter un projet hydraulique admissible respectant les conditions de gestion durable de la ressource en eau.",
+        "lien": "https://www.europe-en-occitanie.eu/FEADER-Occitanie-2023-2027-Aide-aux-infrastructures-hydrauliques-sur-les-territoires-46163"
+      },
+      {
+        "titre": "FEADER – Partenariat européen pour l'innovation (PEI)",
+        "description": "Soutien aux projets collectifs d'innovation agricole portant notamment sur la résilience climatique, la transition agroécologique et le développement de nouvelles filières.",
+        "condition": "Le projet doit être porté par un groupe opérationnel du Partenariat européen pour l'innovation et répondre aux objectifs régionaux de développement agricole.",
+        "lien": "https://www.europe-en-occitanie.eu/Partenariat-Europeen-Innovation-FEADER-23-27"
+      },
+      {
+        "titre": "FEADER – Investissements collectifs dans les exploitations agricoles et les CUMA",
+        "description": "Accompagnement des investissements collectifs favorisant la transition agroécologique, la préservation des ressources naturelles et l'adaptation climatique des exploitations.",
+        "condition": "Le projet doit être présenté par une CUMA éligible et respecter les critères de l'appel à projets régional.",
+        "lien": "https://www.europe-en-occitanie.eu/Investissements-exploitations-agricoles-CUMA-FEADER23-27"
+      }
+    ],
+    "Provence-Alpes-Côte d'Azur": [
+      {
+        "titre": "FEADER – Programme régional 2023-2027 : transition agroenvironnementale",
+        "description": "Soutien à la transition agroécologique des exploitations agricoles, notamment à travers la modernisation, la diversification et l'amélioration de leurs performances environnementales.",
+        "condition": "Le porteur doit être un agriculteur actif ou un bénéficiaire collectif admissible et présenter un projet correspondant à un appel à projets régional.",
+        "lien": "https://europe.maregionsud.fr/"
+      },
+      {
+        "titre": "FEADER – Création et extension de réseaux d'irrigation agricole",
+        "description": "Soutien aux projets collectifs de création ou d'extension de réseaux hydrauliques agricoles afin de sécuriser l'accès à l'eau et l'adaptation des productions agricoles au changement climatique.",
+        "condition": "Le projet doit respecter les critères techniques et environnementaux régionaux relatifs à la gestion durable de la ressource en eau.",
+        "lien": "https://europe.maregionsud.fr/"
+      },
+      {
+        "titre": "FEADER – Coopération pour la structuration des filières agricoles",
+        "description": "Accompagnement des projets collectifs visant à structurer de nouvelles filières agricoles, développer les débouchés et renforcer la valeur ajoutée des productions régionales.",
+        "condition": "Le projet doit être porté par une coopération réunissant des acteurs agricoles et répondre aux objectifs de structuration des filières définis par la Région.",
+        "lien": "https://europe.maregionsud.fr/"
+      }
+    ],
+    "Nouvelle-Aquitaine": [
+      {
+        "titre": "PCAE – Plan Végétal Environnement (PVE)",
+        "description": "Soutien aux investissements matériels permettant de réduire les intrants, d'améliorer les pratiques agroécologiques et de renforcer la performance environnementale des exploitations végétales.",
+        "condition": "Le demandeur doit être un exploitant agricole éligible et présenter des investissements correspondant aux équipements retenus dans l'appel à projets.",
+        "lien": "https://www.nouvelle-aquitaine.fr/"
+      },
+      {
+        "titre": "PCAE – Investissements collectifs des CUMA",
+        "description": "Accompagnement des investissements collectifs favorisant la diversification des activités agricoles, la transition agroécologique et l'adaptation au changement climatique.",
+        "condition": "Le demandeur doit être une CUMA dont le siège social est situé en Nouvelle-Aquitaine et respecter les critères de sélection régionaux.",
+        "lien": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/pcae-investissements-collectifs-cuma"
+      },
+      {
+        "titre": "PCAE – Plan de modernisation des exploitations agricoles",
+        "description": "Soutien aux investissements améliorant la performance économique et environnementale des exploitations et favorisant leur adaptation au changement climatique ainsi que leur diversification.",
+        "condition": "L'exploitation doit relever d'une catégorie de bénéficiaires admissible et présenter un projet correspondant aux investissements éligibles de l'appel à projets.",
+        "lien": "https://les-aides.nouvelle-aquitaine.fr/economie-et-emploi/pcae-plan-de-modernisation-des-elevages-multi-filieres"
+      },
+      {
+        "titre": "FEADER – Plan de résilience et adaptation de l'agriculture régionale",
+        "description": "Ensemble de dispositifs régionaux accompagnant les investissements agricoles, la gestion de l'eau, la modernisation et l'adaptation des exploitations aux conséquences du changement climatique.",
+        "condition": "Le demandeur doit être un acteur agricole éligible et présenter un projet correspondant aux appels à projets ouverts par la Région.",
+        "lien": "https://www.nouvelle-aquitaine.fr/"
+      },
+      {
+        "titre": "Néo Terra – Stratégie régionale de transition agroécologique",
+        "description": "Cadre régional de soutien à la transition écologique et agricole, favorisant notamment la diversification, la biodiversité, la réduction des intrants et l'adaptation climatique.",
+        "condition": "Le projet doit contribuer aux objectifs de transition écologique et agricole de la Région et correspondre à un dispositif de financement effectivement ouvert.",
+        "lien": "https://www.nouvelle-aquitaine.fr/"
+      }
+    ],
+    "Auvergne-Rhône-Alpes": [
+      {
+        "titre": "FEADER – Investir dans les productions végétales pour limiter les risques climatiques et sanitaires (dispositif 203)",
+        "description": "Soutien aux investissements permettant de protéger les productions végétales contre les aléas climatiques et sanitaires et de renforcer la résilience des exploitations.",
+        "condition": "Le demandeur doit être un agriculteur actif et présenter un investissement admissible concernant une production végétale éligible.",
+        "lien": "https://www.auvergnerhonealpes.fr/aides"
+      },
+      {
+        "titre": "FEADER – Infrastructures hydrauliques agricoles (dispositif 206)",
+        "description": "Soutien aux investissements collectifs permettant d'adapter les territoires agricoles à la raréfaction de l'eau et d'améliorer la gestion durable de la ressource.",
+        "condition": "Le projet doit être porté par une structure collective ou une collectivité éligible et respecter les critères techniques et environnementaux du dispositif.",
+        "lien": "https://www.auvergnerhonealpes.fr/aides"
+      },
+      {
+        "titre": "FEADER – Stratégie locale de développement agri-forêt (dispositif T01)",
+        "description": "Soutien aux démarches territoriales associant agriculture et forêt pour accompagner les transitions agricoles, la gestion de l'eau et l'adaptation au changement climatique.",
+        "condition": "Le projet doit être porté par un partenariat éligible dont le siège est situé en Auvergne-Rhône-Alpes et respecter les critères du dispositif.",
+        "lien": "https://www.auvergnerhonealpes.fr/aides"
+      },
+      {
+        "titre": "FEADER – Projets coopératifs de valorisation des produits agricoles (dispositif 304)",
+        "description": "Soutien aux coopérations agricoles permettant de structurer de nouvelles filières, de valoriser les productions régionales et de prendre en compte les enjeux climatiques.",
+        "condition": "Le projet doit réunir plusieurs acteurs dans une coopération agricole éligible et contribuer à la structuration ou à la transformation d'une filière.",
+        "lien": "https://www.auvergnerhonealpes.fr/aides"
+      },
+      {
+        "titre": "FEADER – Partenariat européen pour l'innovation agricole et forestier (dispositif 601)",
+        "description": "Accompagnement des projets collaboratifs d'innovation visant à développer de nouvelles solutions agricoles et forestières face aux changements climatiques.",
+        "condition": "Le projet doit être porté par un partenariat admissible et répondre aux thématiques de l'appel à projets régional concerné.",
+        "lien": "https://www.auvergnerhonealpes.fr/aides"
+      }
+    ],
+    "Corse": [
+      {
+        "titre": "FEADER – Aides aux investissements dans les exploitations agricoles",
+        "description": "Soutien aux investissements agricoles permettant de moderniser les exploitations, d'améliorer leur compétitivité et de développer de nouvelles productions.",
+        "condition": "Le demandeur doit être un exploitant agricole éligible et présenter un investissement correspondant aux interventions agricoles du volet Corse du PSN 2023-2027.",
+        "lien": "https://europa.corsica/obtenir-une-aide-europeenne/volet-corse-du-plan-strategique-national-2023-2027/"
+      },
+      {
+        "titre": "FEADER – MAEC forfaitaires pour la gestion des ressources en eau",
+        "description": "Soutien aux engagements agroenvironnementaux visant à améliorer la gestion de l'eau et à accompagner les changements de pratiques agricoles.",
+        "condition": "L'exploitant doit respecter les conditions de souscription et les engagements agroenvironnementaux définis dans le dispositif corse.",
+        "lien": "https://europa.corsica/obtenir-une-aide-europeenne/volet-corse-du-plan-strategique-national-2023-2027/"
+      },
+      {
+        "titre": "FEADER – Mesures agroenvironnementales et climatiques surfaciques",
+        "description": "Aides pluriannuelles favorisant la biodiversité, la préservation des paysages et l'amélioration de la fertilité des sols agricoles.",
+        "condition": "L'exploitant doit engager des surfaces agricoles admissibles et respecter les cahiers des charges des MAEC ouvertes en Corse.",
+        "lien": "https://europa.corsica/obtenir-une-aide-europeenne/volet-corse-du-plan-strategique-national-2023-2027/"
+      },
+      {
+        "titre": "FEADER – Aide à la conversion à l'agriculture biologique",
+        "description": "Soutien financier aux exploitations qui convertissent leurs surfaces agricoles à l'agriculture biologique, notamment les productions arboricoles admissibles.",
+        "condition": "L'exploitant doit engager des parcelles dans une démarche de conversion biologique et respecter les obligations réglementaires et les critères régionaux.",
+        "lien": "https://europa.corsica/obtenir-une-aide-europeenne/volet-corse-du-plan-strategique-national-2023-2027/"
+      },
+      {
+        "titre": "FEADER – LEADER : développement rural et projets territoriaux",
+        "description": "Accompagnement des projets locaux de développement rural pouvant soutenir la diversification agricole, les nouvelles filières et les initiatives collectives de transition écologique.",
+        "condition": "Le projet doit être situé dans le périmètre d'un groupe d'action locale corse et correspondre à sa stratégie locale de développement.",
+        "lien": "https://europa.corsica/obtenir-une-aide-europeenne/volet-corse-du-plan-strategique-national-2023-2027/"
+      }
+    ],
+    "Bretagne": [
+      {
+        "titre": "AGRI Invest – Investissements agricoles résilients et productifs (FEADER 2023-2027)",
+        "description": "Dispositif régional soutenant les investissements agricoles destinés à améliorer la résilience climatique, réduire la consommation d'eau, favoriser la biodiversité et encourager la diversification des productions.",
+        "condition": "Le demandeur doit être un exploitant ou une structure agricole éligible et présenter un investissement correspondant à l'un des appels à projets AGRI Invest, avec un contrat de transition agroécologique préalable pour certaines catégories d'investissements.",
+        "lien": "https://europe.bzh/aides/fiches/agri-invest-2026-2027/"
+      },
+      {
+        "titre": "Breizh Bocage 2023-2027 – Plantation et restauration des haies",
+        "description": "Dispositif FEADER soutenant la plantation, le regarnissage et la restauration des haies bocagères ainsi que les actions de gestion durable du bocage et d'accompagnement technique.",
+        "condition": "Le projet doit respecter les critères de l'appel à projets régional et être porté par une structure ou un bénéficiaire admissible selon la nature des travaux.",
+        "lien": "https://europe.bzh/aides/fiches/breizh-bocage-2023-2027/"
+      },
+      {
+        "titre": "AGRI Invest – Investissements résilients eau",
+        "description": "Soutien aux équipements permettant de mieux gérer la ressource en eau, notamment la récupération et le traitement des eaux de pluie et les pratiques réduisant les besoins en eau.",
+        "condition": "Le demandeur doit être un agriculteur éligible et présenter des investissements correspondant aux dépenses retenues dans le cahier des charges régional.",
+        "lien": "https://europe.bzh/aides/fiches/agri-invest-2026-2027/"
+      }
+    ],
+    "Pays de la Loire": [
+      {
+        "titre": "Pays de la Loire Bocage – Plantation de haies, bosquets et agroforesterie (FEADER)",
+        "description": "Dispositif régional soutenant la plantation et le regarnissage de haies, la création de bosquets et l'installation d'arbres intra-parcellaires dans les systèmes agroforestiers.",
+        "condition": "Le projet doit respecter les critères de l'appel à projets régional et, pour les projets individuels, être accompagné par une structure facilitatrice habilitée par la Région.",
+        "lien": "https://www.paysdelaloire.fr/les-aides/pays-de-la-loire-bocage-plantations-et-acquisition-de-materiel"
+      },
+      {
+        "titre": "FEADER – PCAE Végétal",
+        "description": "Soutien aux investissements dans les exploitations végétales pour moderniser les équipements, développer l'agroécologie et améliorer les performances économiques et environnementales.",
+        "condition": "L'exploitant doit présenter un investissement correspondant aux catégories de dépenses éligibles et réaliser la démarche de transition exigée par le dispositif.",
+        "lien": "https://www.paysdelaloire.fr/les-aides/feader-pcae-vegetal"
+      },
+      {
+        "titre": "FEADER – Mesures agroenvironnementales et climatiques (MAEC forfaitaires)",
+        "description": "Accompagnement financier des exploitations qui font évoluer leurs pratiques agricoles afin de réduire leur impact environnemental et améliorer la résilience de leurs systèmes de production.",
+        "condition": "L'exploitation doit satisfaire aux conditions de souscription et aux objectifs de transition prévus dans l'appel à projets régional.",
+        "lien": "https://www.paysdelaloire.fr/mon-conseil-regional/les-missions/europe/comprendre-les-fonds-europeens/feader-agriculture-et-developpement-durable"
+      },
+      {
+        "titre": "FEADER – LEADER, développement rural et diversification agricole",
+        "description": "Financement de projets locaux contribuant au développement économique rural, à la diversification des activités agricoles et à la transition écologique des territoires.",
+        "condition": "Le projet doit être situé dans le périmètre d'un groupe d'action locale et correspondre à sa stratégie locale de développement.",
+        "lien": "https://www.paysdelaloire.fr/mon-conseil-regional/les-missions/europe/solliciter-les-fonds-europeens/feader"
+      }
+    ],
+    "Centre-Val de Loire": [
+      {
+        "titre": "FEADER – Programme régional de développement rural et de transition agricole",
+        "description": "Soutien européen au développement rural, à la transition agricole et environnementale et aux investissements contribuant à la préservation des ressources naturelles.",
+        "condition": "Le porteur doit présenter un projet correspondant à une intervention FEADER ouverte en Centre-Val de Loire et respecter ses critères d'éligibilité.",
+        "lien": "https://www.centre-valdeloire.fr/comprendre/europe-et-international/europe/les-fonds-europeens-en-region-centre-val-de-loire"
+      },
+      {
+        "titre": "Appels à projets Haies et Agroforesterie – Plantation d'arbres intra-parcellaires",
+        "description": "Dispositif régional visant à accompagner l'implantation de haies et d'arbres dans les parcelles agricoles pour favoriser la biodiversité, limiter l'érosion et améliorer l'adaptation au changement climatique.",
+        "condition": "Le projet doit correspondre à un appel à projets effectivement ouvert et respecter les critères techniques et environnementaux définis par la Région et ses partenaires.",
+        "lien": "https://www.centre-valdeloire.fr/le-guide-des-aides-de-la-region-centre-valdeloire"
+      },
+      {
+        "titre": "Mobilisation pour le climat et la transition écologique",
+        "description": "Aide régionale accompagnant des projets contribuant à la transition écologique, à l'adaptation au changement climatique et à la préservation des ressources naturelles.",
+        "condition": "Le demandeur doit appartenir à une catégorie de bénéficiaires admissibles et présenter un projet répondant aux objectifs du dispositif régional.",
+        "lien": "https://www.centre-valdeloire.fr/le-guide-des-aides-de-la-region-centre-valdeloire/mobilisation-pour-le-climat-et-la-transition"
+      },
+      {
+        "titre": "CAP Filière Horticulture-Pépinières",
+        "description": "Programme régional et européen accompagnant le développement, la compétitivité et la résilience des entreprises horticoles et des pépinières, notamment face aux évolutions climatiques.",
+        "condition": "Le bénéficiaire doit appartenir à la filière horticole ou pépiniériste et présenter un projet correspondant aux actions prévues dans le contrat de filière.",
+        "lien": "https://www.centre-valdeloire.fr/le-guide-des-aides-de-la-region-centre-valdeloire/horticulture-pepinieres"
+      }
+    ],
+    "Normandie": [
+      {
+        "titre": "Normandie Agriculture Investissement – Investissements agricoles (FEADER)",
+        "description": "Dispositif régional et européen accompagnant les investissements des exploitations agricoles en matière de production primaire, de modernisation, de diversification et de transformation en circuit court.",
+        "condition": "Le demandeur doit être un agriculteur ou une structure agricole éligible et présenter un projet d'investissement répondant aux critères régionaux.",
+        "lien": "https://www.europe-en-normandie.eu/fonds-europeen-agricole-pour-le-developpement-rural-feader"
+      },
+      {
+        "titre": "FEADER – Mesures de transition des pratiques agricoles",
+        "description": "Soutien aux projets agricoles favorisant l'évolution des pratiques, la préservation des ressources naturelles et l'adaptation des exploitations aux changements climatiques.",
+        "condition": "L'exploitation doit répondre aux conditions d'éligibilité de l'intervention régionale concernée et respecter les engagements environnementaux prévus.",
+        "lien": "https://www.europe-en-normandie.eu/fonds-europeen-agricole-pour-le-developpement-rural-feader"
+      },
+      {
+        "titre": "FEADER – Innovation et coopération agricole",
+        "description": "Accompagnement des projets collaboratifs d'expérimentation et d'innovation visant à développer de nouvelles solutions agricoles, notamment en matière d'agroécologie et de résilience climatique.",
+        "condition": "Le projet doit être porté par un partenariat admissible et répondre aux priorités de l'intervention FEADER ou de l'appel à projets régional.",
+        "lien": "https://www.europe-en-normandie.eu/fonds-europeen-agricole-pour-le-developpement-rural-feader"
+      },
+      {
+        "titre": "FEADER – LEADER, développement rural et diversification des activités",
+        "description": "Soutien aux initiatives locales de développement rural pouvant concerner la diversification agricole, les nouvelles filières, les circuits courts et les projets environnementaux.",
+        "condition": "Le projet doit être situé dans le périmètre d'un groupe d'action locale normand et correspondre à sa stratégie territoriale.",
+        "lien": "https://www.europe-en-normandie.eu/liaison-entre-action-de-developpement-de-leconomie-rurale-leader"
+      },
+      {
+        "titre": "FEADER – Installation et démarrage de projets agricoles durables",
+        "description": "Accompagnement des nouveaux projets d'installation agricole permettant de développer des exploitations viables et de nouvelles orientations de production.",
+        "condition": "Le porteur doit satisfaire aux conditions d'installation et aux critères d'éligibilité du dispositif Normandie Démarrage Installation.",
+        "lien": "https://www.europe-en-normandie.eu/normandie-demarrage-installation-accompagner-les-nouveaux-projets-agricoles"
+      }
+    ],
+    "Île-de-France": [
+      {
+        "titre": "FEADER – Investissements agricoles : adaptation au changement climatique et transition",
+        "description": "Soutien aux investissements agricoles permettant d'améliorer la résilience climatique des exploitations, de préserver les ressources en eau, de protéger les sols et de favoriser la biodiversité.",
+        "condition": "Le bénéficiaire doit être un agriculteur actif exploitant une exploitation dont le siège est situé en Île-de-France et présenter un investissement inscrit dans les dépenses éligibles de l'appel à projets.",
+        "lien": "https://www.iledefrance.fr/aides-et-appels-a-projets/feader-investissements-agricoles-adaptation-au-changement-climatique-et-transition-aap-2026"
+      },
+      {
+        "titre": "FEADER – Investissements agricoles environnementaux non productifs",
+        "description": "Soutien aux plantations de haies, à la création de systèmes agroforestiers, aux corridors écologiques et aux aménagements favorables à la biodiversité agricole.",
+        "condition": "Le demandeur doit être un agriculteur actif disposant d'une exploitation en Île-de-France et présenter un projet d'investissement environnemental admissible.",
+        "lien": "https://www.iledefrance.fr/aides-et-appels-a-projets/feader-soutien-aux-investissements-agricoles-environnementaux-non-productifs-aap-2026"
+      },
+      {
+        "titre": "FEADER – Soutien aux investissements agricoles : diversification",
+        "description": "Accompagnement des investissements permettant aux exploitations agricoles de développer de nouvelles productions et de diversifier leurs activités.",
+        "condition": "Le bénéficiaire doit être un agriculteur actif disposant d'une exploitation en Île-de-France et présenter un projet de diversification répondant aux dépenses éligibles.",
+        "lien": "https://www.iledefrance.fr/aides-et-appels-a-projets/feader-soutien-aux-investissements-agricoles-diversification-aap-2026"
+      },
+      {
+        "titre": "FEADER – LEADER : développement rural francilien",
+        "description": "Financement de projets territoriaux contribuant au développement rural, à l'innovation agricole, à la diversification et à la transition écologique.",
+        "condition": "Le projet doit être situé sur le territoire d'un groupe d'action locale francilien et correspondre à sa stratégie locale de développement.",
+        "lien": "https://www.iledefrance.fr/aides-et-appels-a-projets/feader-projets-leader-contribuant-au-developpement-rural-francilien-770501"
+      }
+    ],
+    "Hauts-de-France": [
+      {
+        "titre": "PRE'AD – Plan de résilience et d'adaptation des exploitations agricoles (FEADER)",
+        "description": "Programme régional soutenant les investissements de modernisation, de résilience climatique et d'adaptation des exploitations agricoles, notamment pour faire évoluer les systèmes de production.",
+        "condition": "Le demandeur doit être un exploitant agricole ou une structure admissible et présenter un projet correspondant aux interventions et appels à projets FEADER régionaux.",
+        "lien": "https://www.hautsdefrance.fr/"
+      },
+      {
+        "titre": "Soutien aux projets de développement agricole – Prêt à taux réduit",
+        "description": "Dispositif régional accompagnant les projets agricoles d'envergure visant le développement, la diversification ou la commercialisation de nouvelles productions.",
+        "condition": "Le porteur doit être un agriculteur présentant un projet de développement agricole répondant aux critères d'intervention de la Région.",
+        "lien": "https://www.hautsdefrance.fr/"
+      },
+      {
+        "titre": "FEADER – Aide à la diversification des activités agricoles",
+        "description": "Accompagnement des projets de diversification à la ferme permettant de développer de nouvelles activités et de renforcer la résilience économique des exploitations.",
+        "condition": "Le projet doit correspondre à un appel à projets régional FEADER ouvert et respecter les critères d'éligibilité et de sélection applicables.",
+        "lien": "https://www.hautsdefrance.fr/"
+      },
+      {
+        "titre": "Aide à la régénération des prairies et à la résilience climatique",
+        "description": "Accompagnement des exploitations agricoles dans la régénération des surfaces végétales afin d'améliorer leur résistance aux épisodes de sécheresse et aux aléas climatiques.",
+        "condition": "Le demandeur doit être un exploitant agricole éligible et présenter un projet correspondant aux critères régionaux de soutien à la régénération des prairies.",
+        "lien": "https://www.hautsdefrance.fr/"
+      }
+    ],
+    "Grand Est": [
+      {
+        "titre": "FEADER – Infrastructures agroécologiques (IAE)",
+        "description": "Soutien à la plantation et à la restauration de haies, d'arbres intraparcellaires, de bosquets et d'autres infrastructures écologiques favorisant la biodiversité et la résilience climatique des exploitations.",
+        "condition": "Le demandeur doit être un agriculteur ou une structure admissible et présenter un projet respectant les prescriptions techniques et environnementales de l'appel à projets régional.",
+        "lien": "https://biodiversite.grandest.fr/nos-actualites/lappel-a-projets-feader-infrastructures-agro-ecologiques-est-lance/"
+      },
+      {
+        "titre": "AXEO – Aide à l'accès, à l'économie et au pilotage de l'eau en agriculture",
+        "description": "Soutien aux études, expérimentations et investissements permettant d'améliorer la gestion de l'eau, de réduire les consommations et de développer des activités agricoles plus économes en ressources hydriques.",
+        "condition": "Le bénéficiaire doit être un exploitant agricole ou une structure collective admissible et présenter un projet relevant de l'un des volets du dispositif.",
+        "lien": "https://www.grandest.fr/vos-aides-regionales/economie-eau-agriculture/"
+      },
+      {
+        "titre": "FEADER – Aide à la diversification des productions agricoles",
+        "description": "Accompagnement des projets de diversification des productions et de développement de nouvelles activités agricoles permettant de renforcer la viabilité des exploitations.",
+        "condition": "L'exploitant doit présenter un projet de diversification correspondant aux interventions FEADER et aux appels à projets ouverts dans le Grand Est.",
+        "lien": "https://beeurope.grandest.fr/"
+      },
+      {
+        "titre": "FEADER – Aide à la conversion à l'agriculture biologique",
+        "description": "Soutien aux exploitations qui convertissent leurs surfaces agricoles à l'agriculture biologique, y compris certaines productions végétales et arboricoles.",
+        "condition": "L'exploitant doit engager des surfaces admissibles en conversion biologique et respecter les conditions réglementaires et régionales applicables.",
+        "lien": "https://beeurope.grandest.fr/"
+      },
+      {
+        "titre": "FEADER – Aide à l'installation en agriculture",
+        "description": "Accompagnement des jeunes agriculteurs dans la création ou la reprise d'une exploitation agricole, y compris dans le cadre d'un projet de diversification des productions.",
+        "condition": "Le porteur doit notamment avoir entre 18 et 40 ans, disposer d'une qualification agricole admissible et s'installer pour la première fois comme chef d'exploitation dans le Grand Est.",
+        "lien": "https://www.grandest.fr/vos-aides-regionales/installation-agriculture/"
+      }
+    ],
+    "Bourgogne-Franche-Comté": [
+      {
+        "titre": "Bocage et paysages – Plantation de haies et d'arbres",
+        "description": "Aide régionale soutenant la replantation de haies bocagères, la restauration de haies dégradées, la plantation de bosquets et les alignements d'arbres dans les espaces agricoles.",
+        "condition": "Le bénéficiaire doit être un agriculteur ou une autre catégorie de porteur admissible disposant d'un projet de plantation répondant au règlement régional.",
+        "lien": "https://www.bourgognefranchecomte.fr/node/896"
+      },
+      {
+        "titre": "FEADER – Investissements pour la diversification des activités et des productions agricoles",
+        "description": "Soutien aux investissements permettant de développer des productions agricoles émergentes, de diversifier les activités et de renforcer la compétitivité des exploitations.",
+        "condition": "Le demandeur doit être un exploitant agricole admissible et présenter un projet correspondant aux productions et dépenses éligibles définies dans l'appel à projets régional.",
+        "lien": "https://europe-bfc.eu/nos-aides/investissements-pour-la-diversification-des-activites-et-des-productions-agricoles"
+      },
+      {
+        "titre": "PEEPA – Petits équipements pour des exploitations performantes et adaptables",
+        "description": "Soutien à l'acquisition de petits équipements agricoles contribuant à l'adaptation au changement climatique, à l'économie des ressources naturelles et à l'amélioration des performances culturales.",
+        "condition": "Le demandeur doit être un agriculteur dont le siège d'exploitation est situé en Bourgogne-Franche-Comté et présenter un équipement répondant aux critères du règlement régional.",
+        "lien": "https://www.bourgognefranchecomte.fr/node/3875"
+      },
+      {
+        "titre": "MAEC forfaitaire – Transition des pratiques agricoles",
+        "description": "Accompagnement pluriannuel des exploitations souhaitant faire évoluer leurs pratiques vers des systèmes agricoles plus durables et plus respectueux de l'environnement.",
+        "condition": "L'exploitant doit disposer de son siège en Bourgogne-Franche-Comté, s'engager dans un contrat d'accompagnement technique et respecter les obligations de moyens et de résultats du dispositif.",
+        "lien": "https://www.bourgognefranchecomte.fr/node/4265"
+      },
+      {
+        "titre": "Vergers de sauvegarde – Préservation des variétés fruitières",
+        "description": "Soutien à la création de vergers destinés à sauvegarder les variétés fruitières anciennes et régionales, avec des aménagements complémentaires favorables à la biodiversité.",
+        "condition": "Le bénéficiaire doit appartenir à une catégorie de porteurs admissibles et présenter un projet de verger respectant les critères techniques régionaux.",
+        "lien": "https://www.bourgognefranchecomte.fr/node/895"
+      },
+      {
+        "titre": "FEADER – Programme régional de développement rural 2023-2027",
+        "description": "Cadre de financement européen régional soutenant les pratiques agricoles durables, la biodiversité, la transition agroécologique et le développement des exploitations rurales.",
+        "condition": "Le porteur doit présenter un projet correspondant à une intervention FEADER ouverte en Bourgogne-Franche-Comté et respecter les conditions propres à cette intervention.",
+        "lien": "https://www.europe-bfc.eu/comprendre-les-aides-europeennes/le-volet-regional-du-plan-strategique-national-feader"
+      }
+    ]
+  },
+  "parCulture": {
+    "Vigne": "En sortie de vigne, vérifie d'abord les règles de restructuration ou d'arrachage de ton bassin ainsi que les conditions de conversion parcellaire avant tout engagement.",
+    "Céréales": "Sur des parcelles céréalières, privilégie les dispositifs liés à la diversification des assolements, aux haies ou à l'agroforesterie intra-parcellaire.",
+    "Arboriculture": "En verger existant, regarde en priorité les aides à la résilience climatique, à la sobriété hydrique et aux projets collectifs de structuration de filière.",
+    "Prairie / Jachère": "Sur prairie ou jachère, les leviers portent souvent sur les haies, l'agroforesterie ou la biodiversité, sous réserve du maintien de la vocation agricole.",
+    "Olivier": "En contexte méditerranéen, les pistes se recoupent souvent avec l'adaptation à la sécheresse, l'arboriculture pérenne et les filières locales.",
+    "Autre": "Pour une culture spécifique, fais valider la compatibilité agronomique et l'éligibilité parcellaire avec la Chambre d'agriculture locale."
+  },
+  "seuilsSurface": {
+    "lt2": "Moins de 2 ha : format adapté à un test ou à une diversification ciblée ; vérifie les seuils minimaux d'éligibilité des appels à projets.",
+    "2_5": "2 à 5 ha : surface intermédiaire intéressante pour structurer un îlot de diversification ou un projet collectif local.",
+    "5_10": "5 à 10 ha : un accompagnement technico-économique préalable et une vérification du calendrier de dépôt sont vivement conseillés.",
+    "gt10": "Plus de 10 ha : projet structurant ; anticipe le diagnostic parcellaire, l'accès aux débouchés et les règles de cumul d'aides."
+  },
+  "departementales": {
+    "09": [
+      {
+        "titre": "Chambre d'agriculture de l'Ariège",
+        "description": "Interlocuteur technique pour le diagnostic parcellaire, les projets de diversification agricole, l'agroforesterie et l'accompagnement des demandes d'aides.",
+        "condition": "Parcelle ou exploitation située dans le département de l'Ariège.",
+        "lien": "https://ariege.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Ariège",
+        "description": "Interlocuteur institutionnel pour identifier les éventuels soutiens locaux à la plantation d'arbres, à la biodiversité et à la gestion de l'eau ; aucun dispositif départemental récurrent spécifique à ces plantations n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé en Ariège.",
+        "lien": "https://www.ariege.fr/"
+      }
+    ],
+    "11": [
+      {
+        "titre": "Chambre d'agriculture de l'Aude",
+        "description": "Accompagnement technique des agriculteurs pour les projets de diversification, les diagnostics de parcelles et les démarches agroenvironnementales.",
+        "condition": "Exploitation ou parcelle agricole située dans le département de l'Aude.",
+        "lien": "https://aude.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Aude",
+        "description": "Interlocuteur pour les dispositifs territoriaux concernant la préservation des ressources naturelles, la biodiversité et l'adaptation climatique ; aucun dispositif départemental récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans l'Aude.",
+        "lien": "https://www.aude.fr/"
+      }
+    ],
+    "12": [
+      {
+        "titre": "Chambre d'agriculture de l'Aveyron",
+        "description": "Accompagnement des exploitants dans leurs projets d'évolution des systèmes agricoles, de diversification végétale et d'adaptation aux contraintes climatiques.",
+        "condition": "Exploitation agricole située dans le département de l'Aveyron.",
+        "lien": "https://aveyron.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Aveyron",
+        "description": "Interlocuteur institutionnel pour les aides territoriales relatives à l'agriculture, aux paysages, à la biodiversité et à la gestion de l'eau ; aucun dispositif départemental récurrent spécifique au caroubier n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé en Aveyron.",
+        "lien": "https://www.aveyron.fr/"
+      }
+    ],
+    "30": [
+      {
+        "titre": "Chambre d'agriculture du Gard",
+        "description": "Accompagnement technique des exploitants pour la diversification des cultures, l'adaptation à la sécheresse, la gestion de l'eau et les projets agroforestiers.",
+        "condition": "Exploitation ou parcelle agricole située dans le Gard.",
+        "lien": "https://gard.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Gard",
+        "description": "Interlocuteur pour les politiques territoriales de préservation de la biodiversité, des espaces naturels et de la ressource en eau ; aucun dispositif départemental récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans le Gard.",
+        "lien": "https://www.gard.fr/"
+      }
+    ],
+    "31": [
+      {
+        "titre": "Chambre d'agriculture de la Haute-Garonne",
+        "description": "Accompagnement technique pour les diagnostics agricoles, les projets de diversification, l'agroforesterie et le montage des dossiers d'aides.",
+        "condition": "Exploitation ou parcelle agricole située en Haute-Garonne.",
+        "lien": "https://hautegaronne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Programme départemental de plantation de haies du Conseil départemental de la Haute-Garonne",
+        "description": "Programme annuel proposant un accompagnement technique, la fourniture de végétaux et les fournitures nécessaires à la plantation de haies agricoles.",
+        "condition": "Le projet doit respecter les conditions départementales de plantation, notamment les critères de longueur minimale et maximale annuelle, et faire l'objet d'une candidature pendant la campagne ouverte.",
+        "lien": "https://www.haute-garonne.fr/planter-des-haies-sur-une-parcelle-agricole"
+      },
+      {
+        "titre": "Direction de l'Agro-Écologie du Conseil départemental de la Haute-Garonne",
+        "description": "Service départemental accompagnant les agriculteurs dans leurs projets de transition agroécologique, de plantation de haies et de préservation des ressources naturelles.",
+        "condition": "Projet agricole situé en Haute-Garonne et correspondant aux missions d'accompagnement de la Direction de l'Agro-Écologie.",
+        "lien": "https://www.haute-garonne.fr/"
+      }
+    ],
+    "32": [
+      {
+        "titre": "Chambre d'agriculture du Gers",
+        "description": "Accompagnement des agriculteurs dans les projets de diversification, d'agroforesterie, de gestion durable des sols et d'adaptation aux épisodes de sécheresse.",
+        "condition": "Exploitation agricole située dans le département du Gers.",
+        "lien": "https://gers.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Gers",
+        "description": "Interlocuteur institutionnel pour identifier les soutiens locaux en faveur de l'agriculture durable, de la biodiversité et de la gestion de l'eau ; aucun dispositif départemental récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans le Gers.",
+        "lien": "https://www.gers.fr/"
+      }
+    ],
+    "34": [
+      {
+        "titre": "Chambre d'agriculture de l'Hérault",
+        "description": "Accompagnement technique des exploitations dans la diversification des cultures méditerranéennes, les projets arboricoles et l'adaptation au changement climatique.",
+        "condition": "Exploitation ou parcelle agricole située dans l'Hérault.",
+        "lien": "https://herault.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Hérault",
+        "description": "Interlocuteur pour les politiques départementales de protection de l'environnement, de préservation de la biodiversité et de gestion des ressources naturelles ; aucun dispositif départemental récurrent spécifique au caroubier n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans l'Hérault.",
+        "lien": "https://herault.fr/"
+      }
+    ],
+    "46": [
+      {
+        "titre": "Chambre d'agriculture du Lot",
+        "description": "Accompagnement des exploitants dans les diagnostics de parcelles, la diversification végétale, les plantations agroforestières et les démarches de financement agricole.",
+        "condition": "Exploitation ou parcelle agricole située dans le Lot.",
+        "lien": "https://www.lot.chambre-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Lot",
+        "description": "Interlocuteur institutionnel pour les politiques territoriales liées à l'environnement, aux paysages, à la biodiversité et à la préservation de l'eau ; aucun dispositif départemental récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans le Lot.",
+        "lien": "https://lot.fr/"
+      }
+    ],
+    "48": [
+      {
+        "titre": "Chambre d'agriculture de la Lozère",
+        "description": "Accompagnement technique des exploitations pour les projets de diversification, l'évolution des systèmes agricoles et l'adaptation aux contraintes climatiques.",
+        "condition": "Exploitation ou parcelle agricole située en Lozère.",
+        "lien": "https://lozere.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Lozère",
+        "description": "Interlocuteur pour les politiques départementales relatives à la biodiversité, aux espaces naturels, aux paysages et à la gestion de l'eau ; aucun dispositif départemental récurrent spécifique à l'agroforesterie agricole n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé en Lozère.",
+        "lien": "https://lozere.fr/"
+      }
+    ],
+    "65": [
+      {
+        "titre": "Chambre d'agriculture des Hautes-Pyrénées",
+        "description": "Accompagnement technique des agriculteurs pour les projets de diversification, de plantation d'arbres, d'agroforesterie et d'adaptation aux changements climatiques.",
+        "condition": "Exploitation ou parcelle agricole située dans les Hautes-Pyrénées.",
+        "lien": "https://hapy.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Hautes-Pyrénées",
+        "description": "Interlocuteur institutionnel pour les politiques locales relatives à l'agriculture, à la préservation des paysages, à la biodiversité et à la ressource en eau ; aucun dispositif départemental récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans les Hautes-Pyrénées.",
+        "lien": "https://www.hautespyrenees.fr/"
+      }
+    ],
+    "66": [
+      {
+        "titre": "Chambre d'agriculture des Pyrénées-Orientales",
+        "description": "Accompagnement technique pour les projets arboricoles méditerranéens, la diversification agricole, la gestion de l'eau et l'adaptation à la sécheresse.",
+        "condition": "Exploitation ou parcelle agricole située dans les Pyrénées-Orientales.",
+        "lien": "https://po.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Pyrénées-Orientales",
+        "description": "Interlocuteur pour les politiques départementales de gestion de la ressource en eau, de protection des paysages et de préservation de la biodiversité ; aucun dispositif départemental récurrent spécifique au caroubier n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans les Pyrénées-Orientales.",
+        "lien": "https://www.ledepartement66.fr/"
+      }
+    ],
+    "81": [
+      {
+        "titre": "Chambre d'agriculture du Tarn",
+        "description": "Accompagnement technique des exploitants dans les projets de diversification, les plantations agroforestières, la gestion des sols et l'adaptation climatique.",
+        "condition": "Exploitation ou parcelle agricole située dans le Tarn.",
+        "lien": "https://tarn.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Tarn",
+        "description": "Interlocuteur institutionnel pour identifier les éventuelles aides locales liées à la biodiversité, aux plantations, aux paysages et à la préservation de l'eau ; aucun dispositif départemental récurrent spécifique à l'agroforesterie agricole n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans le Tarn.",
+        "lien": "https://www.tarn.fr/"
+      }
+    ],
+    "82": [
+      {
+        "titre": "Chambre d'agriculture du Tarn-et-Garonne",
+        "description": "Accompagnement technique des agriculteurs pour les projets de diversification arboricole, d'agroforesterie, de gestion des sols et d'adaptation à la sécheresse.",
+        "condition": "Exploitation ou parcelle agricole située dans le Tarn-et-Garonne.",
+        "lien": "https://agri82.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de Tarn-et-Garonne",
+        "description": "Interlocuteur institutionnel pour les politiques territoriales relatives à l'agriculture, aux paysages, à la biodiversité et à la gestion de l'eau ; aucun dispositif départemental récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans le Tarn-et-Garonne.",
+        "lien": "https://www.tarnetgaronne.fr/"
+      }
+    ],
+    "04": [
+      {
+        "titre": "Chambre d'agriculture des Alpes-de-Haute-Provence",
+        "description": "Accompagnement technique des exploitants pour les diagnostics de parcelles, la diversification arboricole, l'agroforesterie, la gestion de l'eau et le montage des dossiers d'aides.",
+        "condition": "Exploitation ou parcelle agricole située dans les Alpes-de-Haute-Provence.",
+        "lien": "https://paca.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Alpes-de-Haute-Provence",
+        "description": "Interlocuteur institutionnel pour les dispositifs territoriaux relatifs à l'agriculture, à la préservation des paysages et à la gestion de l'eau ; aucun dispositif récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans les Alpes-de-Haute-Provence.",
+        "lien": "https://www.mondepartement04.fr/"
+      }
+    ],
+    "05": [
+      {
+        "titre": "Chambre d'agriculture des Hautes-Alpes",
+        "description": "Accompagnement des exploitants pour les projets de diversification, les diagnostics agricoles, les aménagements agroforestiers et les projets structurants liés à l'eau et à l'irrigation.",
+        "condition": "Exploitation ou parcelle agricole située dans les Hautes-Alpes.",
+        "lien": "https://paca.chambres-agriculture.fr/la-chambre-dagriculture-des-hautes-alpes/"
+      },
+      {
+        "titre": "Conseil départemental des Hautes-Alpes",
+        "description": "Interlocuteur pour les politiques territoriales agricoles, la préservation des ressources naturelles et l'adaptation des exploitations aux contraintes climatiques ; aucun dispositif départemental récurrent spécifique au caroubier n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans les Hautes-Alpes.",
+        "lien": "https://www.hautes-alpes.fr/"
+      }
+    ],
+    "06": [
+      {
+        "titre": "Chambre d'agriculture des Alpes-Maritimes",
+        "description": "Accompagnement technique des exploitants pour la diversification des cultures méditerranéennes, les projets arboricoles, les diagnostics agricoles et l'adaptation à la sécheresse.",
+        "condition": "Exploitation ou parcelle agricole située dans les Alpes-Maritimes.",
+        "lien": "https://www.ca06.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Alpes-Maritimes",
+        "description": "Interlocuteur institutionnel pour les aides à l'investissement agricole et les politiques de préservation de la biodiversité, des paysages et des ressources naturelles.",
+        "condition": "Projet agricole situé dans les Alpes-Maritimes et respectant les critères des dispositifs départementaux ouverts.",
+        "lien": "https://www.departement06.fr/"
+      }
+    ],
+    "13": [
+      {
+        "titre": "Chambre d'agriculture des Bouches-du-Rhône",
+        "description": "Accompagnement technique des exploitants pour les projets de diversification méditerranéenne, l'agroforesterie, les plantations de haies et les démarches agroécologiques.",
+        "condition": "Exploitation ou parcelle agricole située dans les Bouches-du-Rhône.",
+        "lien": "https://paca.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Fonds départemental de gestion de l'espace rural (FDGER)",
+        "description": "Dispositif départemental soutenant la reconquête des friches agricoles, les aménagements sylvopastoraux, les travaux hydrauliques liés à la remise en culture et la plantation de haies.",
+        "condition": "Le projet doit concerner la reconquête d'une parcelle agricole ou pastorale et respecter les engagements de maintien de son usage agricole ou pastoral.",
+        "lien": "https://www.departement13.fr/en-actions/agriculture-peche/le-fonds-departemental-de-gestion-de-lespace-rural-fdger"
+      },
+      {
+        "titre": "Fonds départemental de gestion de l'espace rural – Défense des forêts contre les incendies (FDGER-DFCI)",
+        "description": "Dispositif soutenant la reconquête agricole de terrains en friche pour créer des coupures agricoles contre les incendies, avec notamment des plantations de haies et des aménagements sylvopastoraux.",
+        "condition": "Le projet doit présenter un intérêt reconnu pour la défense des forêts contre les incendies et respecter les engagements de gestion agricole ou pastorale.",
+        "lien": "https://www.departement13.fr/en-actions/agriculture-peche/le-fonds-departemental-de-gestion-de-lespace-rural-de-defense-de-la"
+      },
+      {
+        "titre": "Aide départementale à l'investissement pour les agriculteurs récemment installés",
+        "description": "Soutien aux investissements agricoles favorisant notamment les pratiques respectueuses de l'environnement et les aménagements nécessaires au développement de l'exploitation.",
+        "condition": "Le demandeur doit être installé depuis moins de cinq ans et présenter un investissement correspondant aux dépenses éligibles du dispositif départemental.",
+        "lien": "https://departement13.fr/en-actions/agriculture-peche/aide-linvestissement-pour-les-agriculteurs-installes-depuis-moins-de"
+      }
+    ],
+    "83": [
+      {
+        "titre": "Chambre d'agriculture du Var",
+        "description": "Accompagnement technique des exploitants pour les cultures pérennes, les projets arboricoles méditerranéens, la gestion de l'eau, l'agroforesterie et la diversification agricole.",
+        "condition": "Exploitation ou parcelle agricole située dans le Var.",
+        "lien": "https://paca.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Var",
+        "description": "Interlocuteur institutionnel pour les politiques agricoles, la gestion des ressources naturelles, la préservation des paysages et l'adaptation climatique ; aucun dispositif départemental récurrent spécifique à la plantation de caroubiers n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans le Var.",
+        "lien": "https://www.var.fr/"
+      }
+    ],
+    "84": [
+      {
+        "titre": "Chambre d'agriculture de Vaucluse",
+        "description": "Accompagnement technique des agriculteurs pour les projets de diversification arboricole, les diagnostics de parcelles, l'agroforesterie et la gestion durable de l'eau.",
+        "condition": "Exploitation ou parcelle agricole située dans le Vaucluse.",
+        "lien": "https://paca.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de Vaucluse",
+        "description": "Interlocuteur pour les politiques territoriales agricoles, la préservation des paysages et les initiatives de gestion durable de l'eau ; aucun dispositif départemental récurrent spécifique au caroubier n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans le Vaucluse.",
+        "lien": "https://www.vaucluse.fr/"
+      }
+    ],
+    "2A": [
+      {
+        "titre": "Chambre d'agriculture de région Corse – Antenne de Corse-du-Sud",
+        "description": "Accompagnement technique des agriculteurs pour les projets arboricoles méditerranéens, la diversification des productions, les diagnostics agricoles et la gestion des ressources naturelles.",
+        "condition": "Exploitation ou parcelle agricole située en Corse-du-Sud.",
+        "lien": "https://corse.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Collectivité de Corse – Agriculture et développement rural",
+        "description": "Interlocuteur territorial pour les politiques agricoles, les aides au développement rural, la préservation de la biodiversité et l'adaptation des exploitations au changement climatique.",
+        "condition": "Projet agricole situé en Corse-du-Sud et répondant aux critères des dispositifs territoriaux ouverts.",
+        "lien": "https://www.isula.corsica/"
+      }
+    ],
+    "2B": [
+      {
+        "titre": "Chambre d'agriculture de région Corse – Antenne de Haute-Corse",
+        "description": "Accompagnement technique des exploitants pour les projets de diversification agricole, les plantations arboricoles, l'agroforesterie, la gestion de l'eau et les démarches de financement.",
+        "condition": "Exploitation ou parcelle agricole située en Haute-Corse.",
+        "lien": "https://corse.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Collectivité de Corse – Agriculture et développement rural",
+        "description": "Interlocuteur territorial pour les politiques agricoles, les financements européens régionaux, la préservation des ressources naturelles et l'adaptation climatique des exploitations.",
+        "condition": "Projet agricole situé en Haute-Corse et répondant aux critères des dispositifs territoriaux ouverts.",
+        "lien": "https://www.isula.corsica/"
+      }
+    ],
+    "16": [
+      {
+        "titre": "Chambre d'agriculture de la Charente",
+        "description": "Accompagnement technique des exploitants pour les diagnostics de parcelles, la diversification arboricole, l'agroforesterie et le montage des dossiers d'aides.",
+        "condition": "Exploitation ou parcelle agricole située en Charente.",
+        "lien": "https://charente.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Charente",
+        "description": "Interlocuteur institutionnel pour les dispositifs de préservation des paysages, de biodiversité et de plantation d'arbres ; les conditions d'une éventuelle aide départementale doivent être vérifiées auprès du Département.",
+        "condition": "Projet agricole ou environnemental situé en Charente.",
+        "lien": "https://www.lacharente.fr/"
+      }
+    ],
+    "17": [
+      {
+        "titre": "Chambre d'agriculture interdépartementale Charente-Maritime Deux-Sèvres",
+        "description": "Accompagnement technique des agriculteurs pour les projets de diversification, les plantations arboricoles, l'agroforesterie et la gestion durable des ressources naturelles.",
+        "condition": "Exploitation ou parcelle agricole située en Charente-Maritime.",
+        "lien": "https://cmds.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Programme EVA 17 – Entretien et Valorisation de l'Arbre",
+        "description": "Dispositif départemental récurrent accompagnant les plantations de haies champêtres, de bosquets et d'arbres dans les espaces agricoles et ruraux, avec fourniture de plants, paillage, protections et conseils techniques.",
+        "condition": "Le projet doit être situé en Charente-Maritime et respecter les modalités de plantation et d'accompagnement définies par le Département et la Chambre d'agriculture.",
+        "lien": "https://la.charente-maritime.fr/actualites/silence-ca-pousse-en-charente-maritime"
+      },
+      {
+        "titre": "Conseil départemental de la Charente-Maritime – Travaux connexes liés à l'aménagement foncier",
+        "description": "Aide aux travaux hydrauliques agricoles, à la voirie d'exploitation et à la plantation de haies dans le cadre d'opérations d'aménagement foncier agricole ou forestier.",
+        "condition": "Le bénéficiaire doit être une commune ou une association foncière d'aménagement foncier agricole et forestier engagée dans une opération éligible.",
+        "lien": "https://la.charente-maritime.fr/fiches-aides/travaux-connexes-lies-lamenagement-foncier"
+      }
+    ],
+    "19": [
+      {
+        "titre": "Chambre d'agriculture de la Corrèze",
+        "description": "Accompagnement technique des exploitants pour les projets de diversification, les diagnostics agricoles, les plantations arboricoles et l'adaptation au changement climatique.",
+        "condition": "Exploitation ou parcelle agricole située en Corrèze.",
+        "lien": "https://correze.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Aide départementale à la diversification agricole et à l'adaptation climatique",
+        "description": "Dispositif départemental soutenant les investissements permettant de diversifier les productions agricoles et de développer des systèmes de production plus résilients aux aléas climatiques.",
+        "condition": "L'exploitation doit être située en Corrèze et présenter un projet de diversification avec des débouchés commerciaux contractualisés ou formalisés.",
+        "lien": "https://www.correze.fr/services-en-ligne/les-aides/aide-la-diversification-agricole-et-ladaptation-climatique"
+      },
+      {
+        "titre": "Dispositif départemental de soutien aux exploitations agricoles face aux aléas climatiques",
+        "description": "Aide aux exploitations pour protéger les cultures et les sols contre la chaleur et l'évaporation, notamment par le paillage organique, l'enherbement des vergers et les engrais verts.",
+        "condition": "L'exploitation doit respecter les seuils d'activité et les critères propres au volet arboriculture ou maraîchage du dispositif.",
+        "lien": "https://www.correze.fr/dispositif-departemental-de-soutien-aux-exploitations-agricoles-face-aux-aleas-climatiques"
+      },
+      {
+        "titre": "Conseil départemental de la Corrèze – Aides agricoles et gestion de l'eau",
+        "description": "Interlocuteur pour les dispositifs départementaux de diversification, d'adaptation climatique, d'abreuvement et de gestion de l'eau agricole.",
+        "condition": "Projet agricole situé en Corrèze et répondant aux critères du dispositif départemental concerné.",
+        "lien": "https://www.correze.fr/nos-missions/developpement-des-territoires/le-soutien-aux-territoires/les-aides-agricoles"
+      }
+    ],
+    "23": [
+      {
+        "titre": "Chambre d'agriculture de la Creuse",
+        "description": "Accompagnement technique des exploitants pour les projets de diversification, les diagnostics de parcelles, les plantations et les pratiques agroécologiques.",
+        "condition": "Exploitation ou parcelle agricole située dans la Creuse.",
+        "lien": "https://creuse.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Creuse",
+        "description": "Interlocuteur institutionnel pour les politiques agricoles, la préservation de la biodiversité, la gestion de l'eau et l'adaptation des exploitations aux contraintes climatiques ; aucun dispositif départemental récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans la Creuse.",
+        "lien": "https://www.creuse.fr/"
+      }
+    ],
+    "24": [
+      {
+        "titre": "Chambre d'agriculture de la Dordogne",
+        "description": "Accompagnement technique pour les projets de diversification arboricole, les diagnostics agricoles, l'agroforesterie et la gestion durable des ressources naturelles.",
+        "condition": "Exploitation ou parcelle agricole située en Dordogne.",
+        "lien": "https://dordogne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Dordogne",
+        "description": "Interlocuteur pour les politiques départementales de soutien à l'agriculture, à la biodiversité et à la plantation d'essences végétales favorables aux pollinisateurs ; les éventuelles aides directes à la plantation agricole doivent être vérifiées selon les campagnes.",
+        "condition": "Projet agricole ou environnemental situé en Dordogne.",
+        "lien": "https://www.dordogne.fr/"
+      }
+    ],
+    "33": [
+      {
+        "titre": "Chambre d'agriculture de la Gironde",
+        "description": "Accompagnement technique des exploitants pour les projets de diversification agricole, d'arboriculture, d'agroforesterie et d'adaptation au changement climatique.",
+        "condition": "Exploitation ou parcelle agricole située en Gironde.",
+        "lien": "https://gironde.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Aides départementales à la mise en place de pratiques agricoles durables – Plantation de haies et agroforesterie",
+        "description": "Dispositifs départementaux soutenant la plantation, la reconstitution et l'entretien de haies ainsi que l'implantation de systèmes agroforestiers dans les exploitations agricoles.",
+        "condition": "L'exploitant doit disposer d'une parcelle agricole en Gironde et respecter les critères techniques, environnementaux et territoriaux du règlement départemental.",
+        "lien": "https://www.gironde.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Gironde – Agriculture durable",
+        "description": "Interlocuteur pour les politiques agricoles départementales, la transition agroécologique, la préservation des paysages et la gestion des ressources naturelles.",
+        "condition": "Projet agricole situé en Gironde et correspondant aux priorités des dispositifs départementaux ouverts.",
+        "lien": "https://www.gironde.fr/"
+      }
+    ],
+    "40": [
+      {
+        "titre": "Chambre d'agriculture des Landes",
+        "description": "Accompagnement technique des agriculteurs pour la diversification des productions, les plantations arboricoles, l'agroforesterie et l'adaptation aux risques climatiques.",
+        "condition": "Exploitation ou parcelle agricole située dans les Landes.",
+        "lien": "https://landes.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Landes",
+        "description": "Interlocuteur institutionnel pour les politiques agricoles, la préservation des paysages, la biodiversité et la gestion durable de l'eau ; aucun dispositif départemental récurrent spécifique à la plantation de caroubiers n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans les Landes.",
+        "lien": "https://www.landes.fr/"
+      }
+    ],
+    "47": [
+      {
+        "titre": "Chambre d'agriculture de Lot-et-Garonne",
+        "description": "Accompagnement technique des exploitants pour les projets de diversification arboricole, les diagnostics de parcelles, l'agroforesterie et le montage des dossiers de financement.",
+        "condition": "Exploitation ou parcelle agricole située en Lot-et-Garonne.",
+        "lien": "https://lot-et-garonne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "L'arbre dans le paysage rural – Aide à la plantation de haies champêtres et à l'implantation d'arbres",
+        "description": "Dispositif départemental soutenant la plantation de haies champêtres, la restauration des linéaires existants, les alignements d'arbres en parcelles agricoles et certaines plantations fruitières anciennes.",
+        "condition": "Le bénéficiaire doit appartenir aux catégories éligibles et respecter les critères départementaux de longueur de haie, de surface plantée et de choix des essences.",
+        "lien": "https://www.lotetgaronne.fr/vivre/trouver-une-aide/consultez-les-subventions-departementales/larbre-dans-le-paysage-rural-aide-a-la-plantation-de-haies-champetres-et-a-limplantation-darbres"
+      },
+      {
+        "titre": "Conseil départemental de Lot-et-Garonne – Agriculture, forêt et environnement",
+        "description": "Interlocuteur pour les dispositifs départementaux de plantation d'arbres, de préservation des paysages agricoles et de développement de la biodiversité.",
+        "condition": "Projet agricole ou environnemental situé en Lot-et-Garonne et respectant les conditions des aides départementales ouvertes.",
+        "lien": "https://www.lotetgaronne.fr/"
+      }
+    ],
+    "64": [
+      {
+        "titre": "Chambre d'agriculture des Pyrénées-Atlantiques",
+        "description": "Accompagnement technique des agriculteurs pour les projets de diversification, les diagnostics de parcelles, les plantations arboricoles et les pratiques agroécologiques.",
+        "condition": "Exploitation ou parcelle agricole située dans les Pyrénées-Atlantiques.",
+        "lien": "https://pa.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Pyrénées-Atlantiques",
+        "description": "Interlocuteur pour les politiques agricoles, la préservation de la biodiversité, les paysages ruraux et la gestion de l'eau ; aucun dispositif départemental récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé dans les Pyrénées-Atlantiques.",
+        "lien": "https://www.le64.fr/"
+      }
+    ],
+    "79": [
+      {
+        "titre": "Chambre d'agriculture interdépartementale Charente-Maritime Deux-Sèvres",
+        "description": "Accompagnement technique des exploitants pour les projets de diversification agricole, les plantations d'arbres, l'agroforesterie et les démarches de financement.",
+        "condition": "Exploitation ou parcelle agricole située dans les Deux-Sèvres.",
+        "lien": "https://cmds.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "CADS – Bocages et vergers",
+        "description": "Dispositif départemental soutenant la plantation et la restauration de haies, de bosquets, de bandes boisées et d'alignements d'arbres, ainsi que la création de certains vergers.",
+        "condition": "Le projet doit être situé dans les Deux-Sèvres et concerner une plantation ou une restauration correspondant aux catégories de bénéficiaires et aux dépenses éligibles du dispositif.",
+        "lien": "https://www.deux-sevres.fr/services-en-ligne/aides-et-subventions/guide-des-aides/cads-bocages-et-vergers"
+      },
+      {
+        "titre": "Conseil départemental des Deux-Sèvres – Gestion des bassins versants et milieux aquatiques",
+        "description": "Interlocuteur pour les dispositifs territoriaux de préservation de l'eau, des milieux aquatiques et des paysages bocagers, complémentaires des actions de plantation.",
+        "condition": "Projet situé dans les Deux-Sèvres et porté par un bénéficiaire admissible dans le cadre du dispositif territorial concerné.",
+        "lien": "https://www.deux-sevres.fr/"
+      }
+    ],
+    "86": [
+      {
+        "titre": "Chambre d'agriculture de la Vienne",
+        "description": "Accompagnement technique des exploitants pour les projets de diversification, les diagnostics agricoles, les plantations arboricoles et les pratiques agroforestières.",
+        "condition": "Exploitation ou parcelle agricole située dans la Vienne.",
+        "lien": "https://vienne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Vienne – Plan Arbre",
+        "description": "Programme départemental de plantation et de préservation des arbres et des haies contribuant à la biodiversité, aux paysages et à la résilience écologique des territoires.",
+        "condition": "Le projet doit respecter les bénéficiaires, les conditions techniques et la reconduction en vigueur du dispositif départemental avant toute candidature.",
+        "lien": "https://www.lavienne86.fr/"
+      }
+    ],
+    "87": [
+      {
+        "titre": "Chambre d'agriculture de la Haute-Vienne",
+        "description": "Accompagnement technique des agriculteurs pour les diagnostics de parcelles, les projets de diversification, les plantations agroforestières et l'adaptation aux contraintes climatiques.",
+        "condition": "Exploitation ou parcelle agricole située en Haute-Vienne.",
+        "lien": "https://haute-vienne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Haute-Vienne",
+        "description": "Interlocuteur institutionnel pour les politiques agricoles, la biodiversité, les paysages et la gestion durable des ressources naturelles ; aucun dispositif départemental récurrent spécifique à la plantation d'arbres agricoles n'est identifié avec certitude.",
+        "condition": "Projet agricole ou environnemental situé en Haute-Vienne.",
+        "lien": "https://www.haute-vienne.fr/"
+      }
+    ],
+    "01": [
+      {
+        "titre": "Chambre d'agriculture de l'Ain",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs de plantation et de gestion durable des haies.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le département de l'Ain.",
+        "lien": "https://ain.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Soutien du Département de l'Ain à la plantation de haies bocagères",
+        "description": "Le Département soutient le développement des plantations de haies et d'arbres en milieu agricole ainsi que la gestion durable du bocage à l'échelle des exploitations et des territoires.",
+        "condition": "Agriculteurs, collectivités ou propriétaires de terrains concernés par un projet de plantation ou de gestion du maillage bocager dans l'Ain. Vérifier les modalités de dépôt auprès du Département.",
+        "lien": "https://patrimoines.ain.fr/n/haies-bocageres/n:280"
+      }
+    ],
+    "03": [
+      {
+        "titre": "Chambre d'agriculture de l'Allier",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les projets d'agroforesterie et de plantation de haies.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le département de l'Allier.",
+        "lien": "https://allier.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Soutien à l’agroforesterie et à la plantation de haies",
+        "description": "Dispositif départemental soutenant les projets collectifs de développement de l'agroforesterie, l'animation territoriale, la gestion durable des haies et les investissements de plantation d'arbres et de haies. Les projets sont sélectionnés dans le cadre d'appels à candidatures.",
+        "condition": "Personnes physiques ou morales répondant aux critères du dispositif, notamment dans le cadre d'un partenariat territorial. Vérifier les appels à candidatures ouverts et les conditions actualisées auprès du Département.",
+        "lien": "https://www.allier.fr/aide/147/1151-les-aides.htm"
+      }
+    ],
+    "07": [
+      {
+        "titre": "Chambre d'agriculture de l'Ardèche",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les aides agricoles départementales et régionales.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le département de l'Ardèche.",
+        "lien": "https://ardeche.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Aides à la reconquête de la châtaigneraie ardéchoise",
+        "description": "Dispositif départemental et régional de soutien à la restauration, à la reconquête et à la plantation de châtaigniers, afin de maintenir et valoriser les vergers de châtaigniers.",
+        "condition": "Exploitants agricoles disposant de parcelles en Ardèche et répondant aux critères du dispositif ; vérifier les conditions et les dates de dépôt en vigueur.",
+        "lien": "https://www.ardeche.fr/mon-quotidien/agriculture/"
+      },
+      {
+        "titre": "Aides aux investissements dans les systèmes d'irrigation des exploitations agricoles",
+        "description": "Dispositif départemental en partenariat avec la Région Auvergne-Rhône-Alpes pour accompagner les investissements dans les systèmes d'irrigation des exploitations agricoles.",
+        "condition": "Exploitations agricoles situées en Ardèche et investissements répondant aux critères de la mesure concernée. Vérifier les appels à projets et les conditions d'éligibilité.",
+        "lien": "https://www.ardeche.fr/mon-quotidien/agriculture/"
+      }
+    ],
+    "15": [
+      {
+        "titre": "Chambre d'agriculture du Cantal",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le département du Cantal.",
+        "lien": "https://cantal.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Développement de l'agroforesterie et plantation de haies 2023-2027",
+        "description": "Dispositif départemental inscrit dans la programmation FEADER 2023-2027, destiné à soutenir le développement de l'agroforesterie et la plantation de haies. Le Département maintient également un dispositif de restauration ou de replantation de haies et d'alignements d'arbres liés aux opérations d'aménagement foncier.",
+        "condition": "Projets répondant aux critères des dispositifs départementaux et de la programmation FEADER. Pour les plantations liées à l'aménagement foncier, le projet doit être rattaché à une opération concernée.",
+        "lien": "https://www.cantal.fr/vivre-dans-le-cantal/agir-pour-lenvironnement/amenagement-foncier-rural/"
+      }
+    ],
+    "26": [
+      {
+        "titre": "Chambre d'agriculture de la Drôme",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs départementaux liés à l'adaptation climatique et à la gestion de l'eau.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le département de la Drôme.",
+        "lien": "https://drome.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Appel à projets « Rétention et infiltration de l'eau dans les sols agricoles »",
+        "description": "Dispositif départemental visant à favoriser la rétention et l'infiltration de l'eau dans les sols agricoles. Il peut accompagner des démarches collectives comprenant notamment des aménagements tels que des haies, des bandes tampons, des noues ou des mares.",
+        "condition": "Projets agricoles répondant aux critères de l'appel à projets, notamment en matière de rétention et d'infiltration de l'eau. Vérifier l'ouverture d'une nouvelle édition auprès du Département.",
+        "lien": "https://www.ladrome.fr/"
+      }
+    ],
+    "38": [
+      {
+        "titre": "Chambre d'agriculture de l'Isère",
+        "description": "Accompagnement technique des agriculteurs, notamment pour les projets de plantation de haies et d'arbres agroforestiers dans le cadre du dispositif départemental.",
+        "condition": "Siège d'exploitation situé en Isère pour les aides à la plantation destinées aux agriculteurs.",
+        "lien": "https://isere.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Un arbre, un habitant en Isère – Axe agricole",
+        "description": "Programme départemental soutenant la plantation de haies agricoles et d'arbres dans les systèmes agroforestiers ou destinés à apporter de l'ombrage aux animaux. L'accompagnement peut être assuré par la Chambre d'agriculture de l'Isère ou la Fédération départementale des chasseurs selon le type de plantation.",
+        "condition": "Agriculteurs dont le siège d'exploitation est situé en Isère, établissements de formation agricole et, sous certaines conditions, collectivités propriétaires de terrains agricoles loués à des agriculteurs. Engagement d'entretien des plantations selon le règlement du dispositif.",
+        "lien": "https://www.isere.fr/aides-demarches/un-arbre-un-habitant-en-isere-axe-agricole"
+      }
+    ],
+    "42": [
+      {
+        "titre": "Chambre d'agriculture de la Loire",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs agricoles et environnementaux du territoire.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le département de la Loire.",
+        "lien": "https://loire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Loire",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuelles aides agricoles, environnementales ou liées à la plantation de haies.",
+        "condition": "Projet situé dans le département de la Loire. Vérifier auprès du Département l'existence d'un dispositif ouvert adapté au projet.",
+        "lien": "https://www.loire.fr/"
+      }
+    ],
+    "43": [
+      {
+        "titre": "Chambre d'agriculture de la Haute-Loire",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs agricoles et environnementaux du territoire.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le département de la Haute-Loire.",
+        "lien": "https://haute-loire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Haute-Loire",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuelles aides agricoles, environnementales ou liées à la ressource en eau.",
+        "condition": "Projet situé dans le département de la Haute-Loire. Vérifier auprès du Département l'existence d'un dispositif ouvert adapté au projet.",
+        "lien": "https://www.hauteloire.fr/"
+      }
+    ],
+    "63": [
+      {
+        "titre": "Chambre d'agriculture du Puy-de-Dôme",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs départementaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le département du Puy-de-Dôme.",
+        "lien": "https://puydedome.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Développer l'agroforesterie et la plantation de haies",
+        "description": "Dispositif départemental de soutien à la gestion durable du bocage et à la plantation de haies et d'arbres. Il peut concerner des projets portés par des agriculteurs, des communes ou des communautés de communes.",
+        "condition": "Agriculteurs et autres bénéficiaires éligibles selon le règlement départemental. Déposer la demande avant le démarrage des travaux et vérifier les modalités actualisées auprès du Département.",
+        "lien": "https://www.puy-de-dome.fr/"
+      }
+    ],
+    "69": [
+      {
+        "titre": "Chambre d'agriculture du Rhône",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs départementaux relatifs à l'adaptation climatique et à la ressource en eau.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le département du Rhône.",
+        "lien": "https://rhone.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Plan départemental Ressource en eau des exploitations agricoles 2022-2027",
+        "description": "Dispositif départemental accompagnant les projets destinés à améliorer l'accès à l'eau des agriculteurs et à limiter leur impact sur la ressource. Il concerne notamment les études de faisabilité, les forages agricoles, la récupération des eaux de toiture, l'aménagement de mares et les outils de pilotage de l'irrigation.",
+        "condition": "Exploitations agricoles et projets répondant aux critères du plan départemental. Vérifier les appels à projets et les modalités de dépôt auprès du Département.",
+        "lien": "https://www.rhone.fr/"
+      }
+    ],
+    "73": [
+      {
+        "titre": "Chambre d'agriculture Savoie Mont-Blanc",
+        "description": "Chambre interdépartementale accompagnant les exploitants agricoles de Savoie, notamment pour les projets de plantation de haies, d'agroforesterie et d'adaptation des exploitations.",
+        "condition": "Parcelle ou siège d'exploitation situé en Savoie.",
+        "lien": "https://smb.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Cofinancement départemental des mesures FEADER relatives à l'agroforesterie et à la plantation de haies",
+        "description": "Le Département de la Savoie participe au financement des mesures FEADER destinées au développement de l'agroforesterie et à la plantation de haies. Il cofinance également des mesures relatives à l'irrigation agricole et aux infrastructures hydrauliques.",
+        "condition": "Exploitations agricoles et projets répondant aux critères des mesures FEADER concernées. Les demandes sont à déposer selon les modalités de la Région Auvergne-Rhône-Alpes.",
+        "lien": "https://www.savoie.fr/"
+      }
+    ],
+    "74": [
+      {
+        "titre": "Chambre d'agriculture Savoie Mont-Blanc",
+        "description": "Chambre interdépartementale accompagnant les exploitants agricoles de Haute-Savoie, notamment pour les projets de plantation de haies, d'agroforesterie et d'adaptation des exploitations.",
+        "condition": "Parcelle ou siège d'exploitation situé en Haute-Savoie.",
+        "lien": "https://smb.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Haute-Savoie",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuelles aides agricoles, environnementales ou liées à la ressource en eau.",
+        "condition": "Projet situé en Haute-Savoie. Vérifier auprès du Département l'existence d'un dispositif ouvert adapté au projet.",
+        "lien": "https://www.hautesavoie.fr/"
+      }
+    ],
+    "22": [
+      {
+        "titre": "Chambre d'agriculture de région Bretagne – Chambre territoriale des Côtes-d'Armor",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et locaux liés aux haies, à l'agroforesterie et à la gestion de l'eau.",
+        "condition": "Parcelle ou siège d'exploitation situé dans les Côtes-d'Armor.",
+        "lien": "https://bretagne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Côtes-d'Armor",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation de haies, à l'agroforesterie et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans les Côtes-d'Armor.",
+        "lien": "https://cotesdarmor.fr/"
+      }
+    ],
+    "29": [
+      {
+        "titre": "Chambre d'agriculture de région Bretagne – Chambre territoriale du Finistère",
+        "description": "Accompagnement technique des exploitants agricoles, notamment pour la préparation des projets de plantation et le montage des dossiers d'aides.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Finistère.",
+        "lien": "https://bretagne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Plan arbre – Aides aux agriculteurs et propriétaires de terrains agricoles",
+        "description": "Dispositif départemental de soutien aux plantations et à la restauration du bocage. Il concerne notamment la création ou la rénovation de talus, la plantation et la restauration de haies, les bosquets, les alignements d'arbres, les arbres isolés et les projets d'agroforesterie. Le dispositif contribue également à la préservation de la qualité de l'eau.",
+        "condition": "Agriculteurs et propriétaires de terrains agricoles situés dans le Finistère. Projet à préparer avec un conseiller technique et à soumettre au Département avant le commencement des travaux. Le dépôt est limité à un dossier tous les trois ans.",
+        "lien": "https://www.finistere.fr/aides-et-services/economie-attractivite/agriculture-et-alimentation/agriculteurs-les-aides-pour-vos-plantations/"
+      }
+    ],
+    "35": [
+      {
+        "titre": "Chambre d'agriculture de région Bretagne – Chambre territoriale d'Ille-et-Vilaine",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs d'agroforesterie et de plantation d'arbres.",
+        "condition": "Parcelle ou siège d'exploitation situé en Ille-et-Vilaine.",
+        "lien": "https://bretagne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Aide aux projets d'agroforesterie intra-parcellaire",
+        "description": "Appel à projets départemental renouvelé chaque année. Il soutient la conception technique des projets agroforestiers, l'achat des plants et protections, ainsi que les travaux de préparation du sol et de plantation. Les objectifs comprennent l'adaptation climatique, l'amélioration de la qualité de l'eau et le bien-être animal.",
+        "condition": "Agriculteurs à titre principal, personnes en installation progressive affiliées à la MSA ou à l'AMEXA, et personnes morales à objet agricole. Le projet doit être conçu avec un technicien habilité. Vérifier la date limite de la prochaine édition auprès du Département.",
+        "lien": "https://www.ille-et-vilaine.fr/les-aides-du-departement/aide-aux-projets-dagroforesterie-intra-parcellaire-appel-projets"
+      }
+    ],
+    "56": [
+      {
+        "titre": "Chambre d'agriculture de région Bretagne – Chambre territoriale du Morbihan",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et locaux liés à l'agroforesterie, aux haies et à la gestion de l'eau.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Morbihan.",
+        "lien": "https://bretagne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Morbihan",
+        "description": "Interlocuteur départemental pour les questions de bocage, de plantation de haies et d'aménagement du territoire. Un soutien à la création et à la reconstitution de talus, haies, rideaux brise-vent et bosquets est recensé, mais ce dispositif est destiné aux communes, groupements de communes et associations, et non directement aux exploitants agricoles.",
+        "condition": "Pour le dispositif de plantation recensé, projet porté par une commune, un groupement de communes ou une association et non éligible au programme Breizh Bocage. Les agriculteurs peuvent contacter le Département pour être orientés vers les autres dispositifs adaptés.",
+        "lien": "https://www.morbihan.fr/"
+      }
+    ],
+    "44": [
+      {
+        "titre": "Chambre d'agriculture de région Pays de la Loire – Chambre territoriale de Loire-Atlantique",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé en Loire-Atlantique.",
+        "lien": "https://pays-de-la-loire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de Loire-Atlantique",
+        "description": "Interlocuteur départemental pour être orienté vers les dispositifs locaux liés au bocage, aux plantations et à la ressource en eau. Les aides à la plantation de haies agricoles identifiées relèvent notamment de dispositifs régionaux ou nationaux, et non d'une aide départementale récurrente confirmée.",
+        "condition": "Projet situé en Loire-Atlantique.",
+        "lien": "https://www.loire-atlantique.fr/"
+      }
+    ],
+    "49": [
+      {
+        "titre": "Chambre d'agriculture de région Pays de la Loire – Chambre territoriale de Maine-et-Loire",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé en Maine-et-Loire.",
+        "lien": "https://pays-de-la-loire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de Maine-et-Loire",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé en Maine-et-Loire.",
+        "lien": "https://www.maine-et-loire.fr/"
+      }
+    ],
+    "53": [
+      {
+        "titre": "Chambre d'agriculture de région Pays de la Loire – Chambre territoriale de la Mayenne",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé en Mayenne.",
+        "lien": "https://pays-de-la-loire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Mayenne",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation de haies, à l'agroforesterie et à la gestion de l'eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé en Mayenne.",
+        "lien": "https://www.lamayenne.fr/"
+      }
+    ],
+    "72": [
+      {
+        "titre": "Chambre d'agriculture de région Pays de la Loire – Chambre territoriale de la Sarthe",
+        "description": "Accompagnement technique des exploitants agricoles, notamment pour les projets de plantation de haies, de bosquets, d'arbres agroforestiers et de restauration du bocage.",
+        "condition": "Parcelle ou siège d'exploitation situé dans la Sarthe.",
+        "lien": "https://pays-de-la-loire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Aides départementales au bocage",
+        "description": "Dispositif départemental récurrent d'accompagnement technique et financier pour la préservation et la restauration du bocage. Il concerne notamment la plantation de haies et de bosquets, les arbres isolés ou fruitiers, les vergers, l'agroforesterie, la création d'arbres têtards et la création ou restauration de mares.",
+        "condition": "Agriculteurs et autres bénéficiaires du territoire sarthois, sous réserve du respect des conditions techniques propres à chaque action. Les projets agricoles peuvent être accompagnés par la Chambre d'agriculture.",
+        "lien": "https://www.sarthe.fr/developpement-territoires-environnement/patrimoine-naturel-biodiversite/bocage"
+      }
+    ],
+    "85": [
+      {
+        "titre": "Chambre d'agriculture de région Pays de la Loire – Chambre territoriale de la Vendée",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies, d'agroforesterie et de gestion de l'eau.",
+        "condition": "Parcelle ou siège d'exploitation situé en Vendée.",
+        "lien": "https://pays-de-la-loire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Vendée",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé en Vendée.",
+        "lien": "https://www.vendee.fr/"
+      }
+    ],
+    "18": [
+      {
+        "titre": "Chambre d'agriculture du Cher",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Cher.",
+        "lien": "https://centre-valdeloire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Cher",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans le Cher.",
+        "lien": "https://www.departement18.fr/"
+      }
+    ],
+    "28": [
+      {
+        "titre": "Chambre d'agriculture d'Eure-et-Loir",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux liés à l'agroforesterie et à la plantation de haies.",
+        "condition": "Parcelle ou siège d'exploitation situé en Eure-et-Loir.",
+        "lien": "https://centre-valdeloire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental d'Eure-et-Loir",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la gestion de l'eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé en Eure-et-Loir.",
+        "lien": "https://www.eurelien.fr/"
+      }
+    ],
+    "36": [
+      {
+        "titre": "Chambre d'agriculture de l'Indre",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux liés à la plantation de haies et à l'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans l'Indre.",
+        "lien": "https://centre-valdeloire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Indre",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans l'Indre.",
+        "lien": "https://www.indre.fr/"
+      }
+    ],
+    "37": [
+      {
+        "titre": "Chambre d'agriculture d'Indre-et-Loire",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé en Indre-et-Loire.",
+        "lien": "https://centre-valdeloire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental d'Indre-et-Loire",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé en Indre-et-Loire.",
+        "lien": "https://www.touraine.fr/"
+      }
+    ],
+    "41": [
+      {
+        "titre": "Chambre d'agriculture de Loir-et-Cher",
+        "description": "Accompagnement technique des exploitants agricoles, notamment pour les projets de plantation et de gestion durable des haies.",
+        "condition": "Parcelle ou siège d'exploitation situé en Loir-et-Cher.",
+        "lien": "https://centre-valdeloire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de Loir-et-Cher",
+        "description": "Interlocuteur départemental pour les questions relatives à l'environnement, au bocage et à la préservation de la ressource en eau. Un guichet unique de la haie est également mis en place par les services de l'État pour informer sur la réglementation applicable aux haies et orienter les démarches. Il ne constitue pas une aide financière à la plantation.",
+        "condition": "Projet ou parcelle situé en Loir-et-Cher. Pour les questions réglementaires relatives aux haies, contacter le guichet unique départemental.",
+        "lien": "https://www.le-loir-et-cher.fr/"
+      }
+    ],
+    "45": [
+      {
+        "titre": "Chambre d'agriculture du Loiret",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux liés à la plantation d'arbres, aux haies et à l'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Loiret.",
+        "lien": "https://loiret.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Loiret",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans le Loiret.",
+        "lien": "https://www.loiret.fr/"
+      }
+    ],
+    "14": [
+      {
+        "titre": "Chambre d'agriculture de région Normandie – antenne du Calvados",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Calvados.",
+        "lien": "https://normandie.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Aides du Département du Calvados à la plantation de haies",
+        "description": "Dispositif départemental permettant de soutenir la création de haies bocagères, la reconstitution ou l'enrichissement de haies existantes, ainsi que la création ou la réhabilitation de talus et de clôtures associés aux plantations.",
+        "condition": "Le dispositif recensé par l'Agence normande de la biodiversité est ouvert aux particuliers et aux associations. Les exploitants agricoles ne figurent pas parmi les bénéficiaires indiqués sur cette fiche ; vérifier leur éligibilité avant de déposer un projet.",
+        "lien": "https://www.calvados.fr/"
+      }
+    ],
+    "27": [
+      {
+        "titre": "Chambre d'agriculture de région Normandie – antenne de l'Eure",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans l'Eure.",
+        "lien": "https://normandie.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Aide à la plantation de haies en milieu agricole",
+        "description": "Dispositif départemental soutenant les travaux de plantation ou de regarnissage de haies sur les exploitations agricoles. Les dépenses éligibles comprennent notamment le matériel végétal et les travaux de plantation.",
+        "condition": "Exploitations agricoles ayant leur siège social dans l'Eure : exploitants individuels affiliés à la MSA, sociétés agricoles, groupements et associations d'agriculteurs répondant au règlement. Le projet doit respecter les conditions de linéaire et être déposé avant le commencement des travaux.",
+        "lien": "https://eureennormandie.fr/nos-aides-et-services/professionnels/producteurs-et-agriculteurs/aide-a-la-plantation-de-haies/"
+      }
+    ],
+    "50": [
+      {
+        "titre": "Chambre d'agriculture de région Normandie – antenne de la Manche",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et départementaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans la Manche.",
+        "lien": "https://normandie.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Aide du Département de la Manche à la plantation de haies",
+        "description": "Dispositif départemental de soutien aux projets de plantation de haies bocagères. Il contribue à la reconstitution du maillage bocager et à la préservation des paysages et des sols.",
+        "condition": "Projet situé dans la Manche. Les bénéficiaires et les conditions techniques doivent être vérifiés dans le règlement départemental en vigueur avant le dépôt du dossier.",
+        "lien": "https://www.manche.fr/guide-des-aides/plantation-de-haies/"
+      }
+    ],
+    "61": [
+      {
+        "titre": "Chambre d'agriculture de région Normandie – antenne de l'Orne",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs départementaux de plantation et de gestion durable des haies bocagères.",
+        "condition": "Parcelle ou siège d'exploitation situé dans l'Orne.",
+        "lien": "https://normandie.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Politique départementale en faveur de la plantation de haies bocagères",
+        "description": "Dispositif départemental récurrent soutenant la création et la restauration de haies bocagères ainsi que l'élaboration de plans de gestion. Il comprend des aides pour les projets individuels et les opérations groupées privées de plantation.",
+        "condition": "Exploitants agricoles individuels ou sociétés agricoles, CUMA, GIEE et autres bénéficiaires prévus par le règlement. Les opérations groupées privées doivent respecter les conditions de linéaire, de localisation et de composition du projet. La demande doit être déposée avant le début des travaux.",
+        "lien": "https://www.orne.fr/services/environnement/plantation-des-haies"
+      }
+    ],
+    "76": [
+      {
+        "titre": "Chambre d'agriculture de région Normandie – antenne de Seine-Maritime",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé en Seine-Maritime.",
+        "lien": "https://normandie.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Seine-Maritime",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la biodiversité. Les aides recensées concernent notamment la préservation du patrimoine naturel et certains projets de restauration de clos-masures ; aucun dispositif général récurrent spécifiquement destiné aux plantations de haies agricoles n'est confirmé ici.",
+        "condition": "Projet situé en Seine-Maritime. Vérifier auprès du Département les bénéficiaires et les conditions des aides environnementales en vigueur.",
+        "lien": "https://www.seinemaritime.fr/"
+      }
+    ],
+    "21": [
+      {
+        "titre": "Chambre d'agriculture de Côte-d'Or",
+        "description": "Accompagnement technique des exploitants agricoles, notamment pour les diagnostics et les projets agroforestiers.",
+        "condition": "Parcelle ou siège d'exploitation situé en Côte-d'Or.",
+        "lien": "https://cote-dor.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Accompagnement des projets agro-forestiers – Conseil départemental de la Côte-d'Or",
+        "description": "Programme départemental pluriannuel de soutien aux investissements agroforestiers : plantation de haies intra ou extra-parcellaires, arbres isolés, bosquets et arbres productifs ou non productifs. Les objectifs comprennent la diversification agricole, l'adaptation au changement climatique, la protection des sols et la régulation de l'eau.",
+        "condition": "Exploitants agricoles à titre principal et sociétés agricoles répondant aux critères du règlement. Siège d'exploitation situé en Côte-d'Or. Diagnostic technique préalable réalisé par la Chambre d'agriculture, sous réserve des crédits disponibles.",
+        "lien": "https://www.cotedor.fr/aide/accompagnement-des-projets-agro-forestiers"
+      }
+    ],
+    "25": [
+      {
+        "titre": "Chambre interdépartementale d'agriculture Doubs-Territoire de Belfort",
+        "description": "Accompagnement des exploitants agricoles du Doubs, notamment pour les projets de développement des exploitations et les démarches liées à l'environnement et aux haies.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Doubs.",
+        "lien": "https://doubs-territoiredebelfort.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Cofinancement départemental du dispositif régional « Bocage et paysages »",
+        "description": "Le Département du Doubs participe au cofinancement du dispositif régional « Bocage et paysages », qui soutient la plantation de haies bocagères, la restauration de haies dégradées, les bosquets, les arbres isolés en prairie et les alignements d'arbres.",
+        "condition": "Projets situés dans le Doubs et répondant aux critères du dispositif régional. Demande à déposer auprès de la Région Bourgogne-Franche-Comté selon les modalités en vigueur. Vérifier la disponibilité du cofinancement départemental.",
+        "lien": "https://www.bourgognefranchecomte.fr/node/896"
+      }
+    ],
+    "39": [
+      {
+        "titre": "Chambre d'agriculture du Jura",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Jura.",
+        "lien": "https://jura.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Jura",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies, à l'agroforesterie et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans le Jura.",
+        "lien": "https://www.jura.fr/"
+      }
+    ],
+    "58": [
+      {
+        "titre": "Chambre d'agriculture de la Nièvre",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs liés à la gestion des haies, à l'agroforesterie et à l'environnement.",
+        "condition": "Parcelle ou siège d'exploitation situé dans la Nièvre.",
+        "lien": "https://nievre.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Nièvre",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la gestion de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans la Nièvre.",
+        "lien": "https://nievre.fr/"
+      }
+    ],
+    "70": [
+      {
+        "titre": "Chambre d'agriculture de Haute-Saône",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux liés à la plantation de haies et à l'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé en Haute-Saône.",
+        "lien": "https://haute-saone.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Haute-Saône",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé en Haute-Saône.",
+        "lien": "https://www.haute-saone.fr/"
+      }
+    ],
+    "71": [
+      {
+        "titre": "Chambre d'agriculture de Saône-et-Loire",
+        "description": "Accompagnement technique des exploitants agricoles, notamment pour les projets de plantation de haies, d'agroforesterie et de gestion de l'espace agricole.",
+        "condition": "Parcelle ou siège d'exploitation situé en Saône-et-Loire.",
+        "lien": "https://saoneetloire.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Abondement départemental aux aides régionales « Vergers de sauvegarde » et « Bocages et paysages »",
+        "description": "Dispositif départemental complémentaire aux aides de la Région Bourgogne-Franche-Comté. Il soutient la plantation de haies bocagères, la restauration de haies, les bosquets, les alignements d'arbres et les vergers de sauvegarde. Le Département abonde les projets retenus au titre des dispositifs régionaux.",
+        "condition": "Agriculteurs et sociétés agricoles éligibles au dispositif « Bocages et paysages », ainsi que les autres bénéficiaires prévus par les règlements régionaux. Projet situé en Saône-et-Loire et préalablement retenu par la Région ; vérifier la reconduction en vigueur.",
+        "lien": "https://www.saoneetloire.fr/guide-des-aides/abondement-departemental-aux-aides-regionales-vergers-de-sauvegarde-et-bocages-et-paysages/"
+      }
+    ],
+    "89": [
+      {
+        "titre": "Chambre d'agriculture de l'Yonne",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux liés à la plantation de haies et à l'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans l'Yonne.",
+        "lien": "https://yonne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Yonne",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies, à l'agroforesterie et à la gestion de l'eau. Aucun dispositif départemental récurrent suffisamment confirmé comme actuellement ouvert n'est recensé ici.",
+        "condition": "Projet situé dans l'Yonne.",
+        "lien": "https://www.yonne.fr/"
+      }
+    ],
+    "90": [
+      {
+        "titre": "Chambre interdépartementale d'agriculture Doubs-Territoire de Belfort",
+        "description": "Accompagnement des exploitants agricoles du Territoire de Belfort, notamment pour les projets de développement des exploitations et les démarches liées à l'environnement et aux haies.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Territoire de Belfort.",
+        "lien": "https://doubs-territoiredebelfort.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Territoire de Belfort",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans le Territoire de Belfort.",
+        "lien": "https://www.territoiredebelfort.fr/"
+      }
+    ],
+    "08": [
+      {
+        "titre": "Chambre départementale d'agriculture des Ardennes",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans les Ardennes.",
+        "lien": "https://ardennes.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Ardennes",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans les Ardennes.",
+        "lien": "https://www.cd08.fr/"
+      }
+    ],
+    "10": [
+      {
+        "titre": "Chambre départementale d'agriculture de l'Aube",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans l'Aube.",
+        "lien": "https://aube-haute-marne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Aube",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la gestion de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans l'Aube.",
+        "lien": "https://www.aube.fr/"
+      }
+    ],
+    "51": [
+      {
+        "titre": "Chambre départementale d'agriculture de la Marne",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux liés à la plantation de haies, à l'agroforesterie et à la gestion de l'eau.",
+        "condition": "Parcelle ou siège d'exploitation situé dans la Marne.",
+        "lien": "https://marne.chambre-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Marne",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans la Marne.",
+        "lien": "https://www.marne.fr/"
+      }
+    ],
+    "52": [
+      {
+        "titre": "Chambre d'agriculture de la Haute-Marne",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs départementaux et régionaux de plantation de haies, d'arbres et de vergers.",
+        "condition": "Parcelle ou siège d'exploitation situé en Haute-Marne.",
+        "lien": "https://aube-haute-marne.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Politique départementale des espaces naturels sensibles – Soutien à l'implantation de haies, vergers et bandes enherbées",
+        "description": "Dispositif départemental de soutien aux plantations de haies simples ou doubles, aux ripisylves, aux arbres isolés ou d'alignement, aux bosquets et aux vergers fruitiers ou truffiers. Il vise notamment la biodiversité, la protection des sols et la limitation du ruissellement des eaux.",
+        "condition": "Exploitants agricoles justifiant de la maîtrise foncière des parcelles concernées, ainsi que les autres bénéficiaires prévus par le règlement. Les projets doivent respecter les seuils de plantation et faire l'objet d'un dossier complet avant le commencement des travaux.",
+        "lien": "https://haute-marne.fr/"
+      }
+    ],
+    "54": [
+      {
+        "titre": "Chambre d'agriculture de Meurthe-et-Moselle",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux liés à la plantation de haies et à l'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé en Meurthe-et-Moselle.",
+        "lien": "https://meurthe-et-moselle.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de Meurthe-et-Moselle",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la gestion de la ressource en eau. Aucun dispositif départemental récurrent destiné aux exploitants agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé en Meurthe-et-Moselle. Les aides proposées par les intercommunalités, notamment celles du Grand Nancy, ne constituent pas une aide départementale agricole.",
+        "lien": "https://www.meurthe-et-moselle.fr/"
+      }
+    ],
+    "55": [
+      {
+        "titre": "Chambre d'agriculture de la Meuse",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies et d'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé dans la Meuse.",
+        "lien": "https://meuse.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Meuse",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans la Meuse.",
+        "lien": "https://www.meuse.fr/"
+      }
+    ],
+    "57": [
+      {
+        "titre": "Chambre d'agriculture de la Moselle",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs départementaux de plantation de haies et de développement de l'agroforesterie.",
+        "condition": "Parcelle ou siège d'exploitation situé en Moselle.",
+        "lien": "https://moselle.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Aide départementale à la plantation de haies et au développement de l'agroforesterie",
+        "description": "Dispositif du Conseil départemental de la Moselle destiné à soutenir les projets individuels et collectifs de plantation de haies et de développement de l'agroforesterie. Le règlement prévoit également des aides pour les associations et les collectivités. Le dispositif figure dans le guide départemental des aides agricoles.",
+        "condition": "Exploitants agricoles, associations et collectivités selon le volet concerné. Le projet doit respecter le règlement départemental et faire l'objet d'une demande avant le commencement des travaux.",
+        "lien": "https://www.moselle.fr/"
+      }
+    ],
+    "67": [
+      {
+        "titre": "Chambre d'agriculture Alsace",
+        "description": "Chambre interdépartementale compétente pour le Bas-Rhin et le Haut-Rhin. Elle accompagne les exploitants agricoles dans leurs projets de plantation de haies, d'agroforesterie et de gestion durable des ressources naturelles.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Bas-Rhin.",
+        "lien": "https://alsace.chambre-agriculture.fr/"
+      },
+      {
+        "titre": "Collectivité européenne d'Alsace",
+        "description": "Interlocuteur de la collectivité territoriale exerçant les compétences départementales dans le Bas-Rhin et le Haut-Rhin. Elle peut orienter les porteurs de projets vers les dispositifs environnementaux et territoriaux adaptés. Aucun dispositif général récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé dans le Bas-Rhin.",
+        "lien": "https://www.alsace.eu/"
+      }
+    ],
+    "68": [
+      {
+        "titre": "Chambre d'agriculture Alsace",
+        "description": "Chambre interdépartementale compétente pour le Bas-Rhin et le Haut-Rhin. Elle accompagne les exploitants agricoles dans leurs projets de plantation de haies, d'agroforesterie et de gestion durable des ressources naturelles.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Haut-Rhin.",
+        "lien": "https://alsace.chambre-agriculture.fr/"
+      },
+      {
+        "titre": "Collectivité européenne d'Alsace",
+        "description": "Interlocuteur de la collectivité territoriale exerçant les compétences départementales dans le Bas-Rhin et le Haut-Rhin. Elle peut orienter les porteurs de projets vers les dispositifs environnementaux et territoriaux adaptés. Aucun dispositif général récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé dans le Haut-Rhin.",
+        "lien": "https://www.alsace.eu/"
+      }
+    ],
+    "88": [
+      {
+        "titre": "Chambre d'agriculture des Vosges",
+        "description": "Accompagnement technique des exploitants agricoles et orientation vers les dispositifs régionaux et nationaux de plantation de haies, d'agroforesterie et d'adaptation des exploitations au changement climatique.",
+        "condition": "Parcelle ou siège d'exploitation situé dans les Vosges.",
+        "lien": "https://vosges.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Vosges",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans les Vosges.",
+        "lien": "https://www.vosges.fr/"
+      }
+    ],
+    "02": [
+      {
+        "titre": "Chambre d'agriculture de l'Aisne",
+        "description": "Accompagnement technique des exploitants agricoles, notamment pour les projets d'agroforesterie, de plantation de haies et de gestion de l'eau.",
+        "condition": "Parcelle ou siège d'exploitation situé dans l'Aisne.",
+        "lien": "https://hautsdefrance.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Aisne",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans l'Aisne.",
+        "lien": "https://www.aisne.com/"
+      }
+    ],
+    "59": [
+      {
+        "titre": "Chambre d'agriculture du Nord-Pas de Calais",
+        "description": "Chambre compétente pour les exploitants agricoles du Nord et du Pas-de-Calais. Accompagnement technique en agroforesterie, plantation de haies et gestion durable des ressources naturelles.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Nord.",
+        "lien": "https://hautsdefrance.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Nord",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent spécifiquement destiné aux exploitants agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé dans le Nord.",
+        "lien": "https://lenord.fr/"
+      }
+    ],
+    "60": [
+      {
+        "titre": "Chambre d'agriculture de l'Oise",
+        "description": "Accompagnement technique des exploitants agricoles, notamment pour les projets d'agroforesterie, de plantation de haies et de gestion de l'eau.",
+        "condition": "Parcelle ou siège d'exploitation situé dans l'Oise.",
+        "lien": "https://hautsdefrance.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Oise",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans l'Oise.",
+        "lien": "https://www.oise.fr/"
+      }
+    ],
+    "62": [
+      {
+        "titre": "Chambre d'agriculture du Nord-Pas de Calais",
+        "description": "Chambre compétente pour les exploitants agricoles du Nord et du Pas-de-Calais. Accompagnement technique en agroforesterie, plantation de haies et gestion durable des ressources naturelles.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Pas-de-Calais.",
+        "lien": "https://hautsdefrance.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Pas-de-Calais",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans le Pas-de-Calais.",
+        "lien": "https://www.pasdecalais.fr/"
+      }
+    ],
+    "80": [
+      {
+        "titre": "Chambre d'agriculture de la Somme",
+        "description": "Accompagnement technique des exploitants agricoles, notamment pour les projets d'agroforesterie, de plantation de haies et de gestion de l'eau.",
+        "condition": "Parcelle ou siège d'exploitation situé dans la Somme.",
+        "lien": "https://hautsdefrance.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de la Somme",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent suffisamment confirmé n'est recensé ici.",
+        "condition": "Projet situé dans la Somme.",
+        "lien": "https://www.somme.fr/"
+      }
+    ],
+    "75": [
+      {
+        "titre": "Chambre d'agriculture de région Île-de-France",
+        "description": "Chambre régionale compétente pour accompagner les exploitants agricoles franciliens, notamment sur les projets de diversification, d'agroforesterie et de gestion durable des ressources naturelles.",
+        "condition": "Projet agricole situé à Paris ou en Île-de-France.",
+        "lien": "https://idf.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Ville de Paris – Services de la collectivité exerçant les compétences départementales",
+        "description": "Interlocuteur institutionnel pour les questions relatives à l'environnement, à la végétalisation et à la gestion de l'eau. Aucun dispositif départemental récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé à Paris.",
+        "lien": "https://www.paris.fr/"
+      }
+    ],
+    "77": [
+      {
+        "titre": "Chambre d'agriculture de région Île-de-France",
+        "description": "Accompagnement technique des exploitants agricoles de Seine-et-Marne, notamment pour les projets de plantation d'arbres, d'agroforesterie et de gestion de l'eau.",
+        "condition": "Parcelle ou siège d'exploitation situé en Seine-et-Marne.",
+        "lien": "https://idf.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de Seine-et-Marne",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé en Seine-et-Marne.",
+        "lien": "https://www.seine-et-marne.fr/"
+      }
+    ],
+    "78": [
+      {
+        "titre": "Chambre d'agriculture de région Île-de-France",
+        "description": "Accompagnement technique des exploitants agricoles des Yvelines, notamment pour les projets de plantation d'arbres, d'agroforesterie et de gestion durable des ressources naturelles.",
+        "condition": "Parcelle ou siège d'exploitation situé dans les Yvelines.",
+        "lien": "https://idf.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Yvelines",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé dans les Yvelines.",
+        "lien": "https://www.yvelines.fr/"
+      }
+    ],
+    "91": [
+      {
+        "titre": "Chambre d'agriculture de région Île-de-France",
+        "description": "Accompagnement technique des exploitants agricoles de l'Essonne, notamment pour les projets de plantation d'arbres, d'agroforesterie et de gestion durable des ressources naturelles.",
+        "condition": "Parcelle ou siège d'exploitation situé dans l'Essonne.",
+        "lien": "https://idf.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de l'Essonne",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé dans l'Essonne.",
+        "lien": "https://www.essonne.fr/"
+      }
+    ],
+    "92": [
+      {
+        "titre": "Chambre d'agriculture de région Île-de-France",
+        "description": "Chambre régionale compétente pour accompagner les éventuels porteurs de projets agricoles des Hauts-de-Seine et les exploitants franciliens.",
+        "condition": "Projet agricole situé dans les Hauts-de-Seine.",
+        "lien": "https://idf.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental des Hauts-de-Seine",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens environnementaux et les dispositifs relatifs à la végétalisation et à la ressource en eau. Aucun dispositif départemental récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé dans les Hauts-de-Seine.",
+        "lien": "https://www.hauts-de-seine.fr/"
+      }
+    ],
+    "93": [
+      {
+        "titre": "Chambre d'agriculture de région Île-de-France",
+        "description": "Chambre régionale compétente pour accompagner les éventuels porteurs de projets agricoles de Seine-Saint-Denis et les exploitants franciliens.",
+        "condition": "Projet agricole situé en Seine-Saint-Denis.",
+        "lien": "https://idf.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental de Seine-Saint-Denis",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens environnementaux et les dispositifs relatifs à la végétalisation et à la gestion de l'eau. Aucun dispositif départemental récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé en Seine-Saint-Denis.",
+        "lien": "https://seinesaintdenis.fr/"
+      }
+    ],
+    "94": [
+      {
+        "titre": "Chambre d'agriculture de région Île-de-France",
+        "description": "Chambre régionale compétente pour accompagner les éventuels porteurs de projets agricoles du Val-de-Marne et les exploitants franciliens.",
+        "condition": "Projet agricole situé dans le Val-de-Marne.",
+        "lien": "https://idf.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Val-de-Marne",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens environnementaux et les dispositifs relatifs à la végétalisation et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé dans le Val-de-Marne.",
+        "lien": "https://www.valdemarne.fr/"
+      }
+    ],
+    "95": [
+      {
+        "titre": "Chambre d'agriculture de région Île-de-France",
+        "description": "Accompagnement technique des exploitants agricoles du Val-d'Oise, notamment pour les projets de plantation d'arbres, d'agroforesterie et de gestion durable des ressources naturelles.",
+        "condition": "Parcelle ou siège d'exploitation situé dans le Val-d'Oise.",
+        "lien": "https://idf.chambres-agriculture.fr/"
+      },
+      {
+        "titre": "Conseil départemental du Val-d'Oise",
+        "description": "Interlocuteur départemental pour être orienté vers les éventuels soutiens locaux à la plantation d'arbres, aux haies et à la préservation de la ressource en eau. Aucun dispositif départemental récurrent spécifiquement destiné aux plantations agricoles n'est suffisamment confirmé ici.",
+        "condition": "Projet situé dans le Val-d'Oise.",
+        "lien": "https://www.valdoise.fr/"
+      }
+    ]
+  }
+}
